@@ -5,7 +5,7 @@ The population synthesizer generates this household file and a [person file](Pop
 | *Name* | *Definition* | *Scale* | *Join with &hellip;* |
 |--------|--------------|---------|----------------------|
 | HHID | Unique household ID number | Integer, any value | All model files |
-| TAZ | Transportation analysis zone of home location | Integer, 1 to 1454 | [Shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
+| TAZ | Transportation analysis zone of home location | Integer, 1 to 6593 | [Shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
 | HINC | Household income | Year 2000 dollars |   |
 | hworkers | Household members who work | Integer, 0 and up |   |
 | PERSONS | Number of persons in the household | Integer, 1 and up |   |
