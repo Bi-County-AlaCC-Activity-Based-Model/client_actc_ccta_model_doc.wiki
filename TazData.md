@@ -50,16 +50,15 @@ Identical CSV and DBF versions of this file are used by the travel model.  See a
 
 
 
-## TAZ range by county
-| *County Name* | *TAZ range* |
-|--------------|---------|
-| San Francisco | 1-100000 |
-| San Mateo | 100001-200000 |
-| Santa Clara | 200001-300000 |
-| Alameda | 300001-400000 |
-| Contra Costa | 400001-500000 |
-| Solano | 500001-600000 |
-| Napa | 600001-700000 |
-| Sonoma | 700001-800000 |
-| Marin | 800001-805000 |
-| San Joaquin | 805001-900000 |
+## TAZ1454 by county
+| *County Code* | *County Name* | *TAZ 1454 range* |
+|--------|--------------|---------|
+| 1 | San Francisco | 1-190 |
+| 2 | San Mateo | 191-346 |
+| 3 | Santa Clara | 347-714 |
+| 4 | Alameda | 715-1039 |
+| 5 | Contra Costa | 1040-1210 |
+| 6 | Solano | 1211-1290 |
+| 7 | Napa | 1291-1317 |
+| 8 | Sonoma | 1318-1403 |
+| 9 | Marin | 1404-1454 |
