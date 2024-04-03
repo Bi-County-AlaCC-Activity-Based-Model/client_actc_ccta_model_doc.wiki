@@ -1,3 +1,7 @@
+[[Home]] > [[TravelModel]] > [[UsersGuide]] > [[DataDictionary]] > [[TruckDistribution]]
+
+***
+
 MTC uses a simple three-step (generation, distribution, and assignment) commercial vehicle model to generate estimates of four types of commercial vehicles. The four vehicle types are very small (two-axle, four-tire), small (two-axle, six-tire), medium (three-axle), and large or combination trucks (four-or-more-axle).
 
 ## Friction Factors
