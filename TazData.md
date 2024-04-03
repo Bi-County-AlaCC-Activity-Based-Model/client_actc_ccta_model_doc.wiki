@@ -50,15 +50,16 @@ Identical CSV and DBF versions of this file are used by the travel model.  See a
 
 
 
-## TAZ1454 by county
-| *County Code* | *County Name* | *TAZ 1454 range* |
+## TAZ 6593 by county
+| *County Code* | *County Name* | *TAZ 6593 range* |
 |--------|--------------|---------|
-| 1 | San Francisco | 1-190 |
-| 2 | San Mateo | 191-346 |
-| 3 | Santa Clara | 347-714 |
-| 4 | Alameda | 715-1039 |
-| 5 | Contra Costa | 1040-1210 |
-| 6 | Solano | 1211-1290 |
-| 7 | Napa | 1291-1317 |
-| 8 | Sonoma | 1318-1403 |
-| 9 | Marin | 1404-1454 |
+| 1 | San Francisco | 1-636 |
+| 2 | San Mateo | 637-1057 |
+| 3 | Santa Clara | 1058-2078 |
+| 4 | Alameda | 2079-3823 |
+| 5 | Contra Costa | 3824-5344 |
+| 6 | Solano | 5345-5613 |
+| 7 | Napa | 5614-5713 |
+| 8 | Sonoma | 5714-6070 |
+| 9 | Marin | 6071-6271 |
+| 10 | San Joaquin | 6272-6593 |
