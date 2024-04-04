@@ -24,4 +24,4 @@ File location: `main/jointTripData_<iteration>.csv`
 | trip_mode | Travel mode for the trip | Integer, see [[TravelModes#tour-and-trip-modes]] |   |
 | num_participants | Number of participants on the tour | Integer, 2 and up |   |
 | tour_mode | Primary (though not necessarily used) travel mode for the tour | Integer, see [[TravelModes#tour-and-trip-modes]] |   |
-| tour_category | Tour category | String, "JOINT_NON_MANDATORY" |   |
+| tour_category | Tour category | String, "JOINT_NON_MANDATORY", which is the only type of joint tour currently modeled |   |
