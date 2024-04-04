@@ -15,9 +15,9 @@ File location: `main/indivTourData_<iteration>.csv`
 | tour_id | Individual tour number unique to the person | Integer, 0 (1 individual tour), 1, 2, 3, or 4 (5 individual tours) |   |
 | tour_category | Type of tour | String <ul><li>MANDATORY</li> <li>INDIVIDUAL_NON_MANDATORY</li> <li>AT_WORK</li></ul> |   |
 | tour_purpose | Tour purpose, given the type of tour | String <ul><li>work_low</li> <li>work_med</li> <li>work_high</li> <li>work_very high</li> <li>school_grade</li> <li>school_high</li> <li>university</li> <li>atwork_business</li> <li>atwork_eat</li> <li>atwork_maint</li> <li>eatout</li> <li>escort_kids</li> <li>escort_no kids</li> <li>othdiscr</li> <li>othmaint</li> <li>shopping</li> <li>social</li></ul> |   |
-| orig_taz | Origin transportation analysis zone | Integer, 1 to 1454 | [Shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
+| orig_taz | Origin transportation analysis zone | Integer, 1 to 6593 | [Shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
 | orig_walk_segment | Walk to transit origin sub-zone (not located in space) | Integer <ul><li>0 - cannot walk to transit</li> <li>1 - short-walk to transit</li> <li>2 - long-walk to transit</li></ul> |   |
-| dest_taz | Destination transportation analysis zone | Integer, 1 to 1454 | [Shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
+| dest_taz | Destination transportation analysis zone | Integer, 1 to 6593 | [Shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
 | dest_walk_segment | Walk to transit destination sub-zone (not located in space) | Integer <ul><li>0 - cannot walk to transit</li> <li>1 - short-walk to transit</li> <li>2 - long-walk to transit</li> |   |
 | start_hour | Start time of the tour | Integer, 5 to 23, where 5 is the hour from 5 am to 6 am and 23 is the hour from 11 pm to midnight |   |
 | end_hour | End time of the tour | Integer, 5 to 23, where 5 is the hour from 5 am to 6 am and 23 is the hour from 11 pm to midnight |   |
