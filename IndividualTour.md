@@ -4,6 +4,8 @@
 
 Simulation results specific to individual tour decisions.
 
+File location: `main/indivTourData_<iteration>.csv`
+
 | Name | Definition | Scale | Join with &hellip; |
 |---|---|---|---|
 | hh_id | Unique household ID number | Long integer, any value | All model files, [synthetic population household file](PopSynHousehold) |
