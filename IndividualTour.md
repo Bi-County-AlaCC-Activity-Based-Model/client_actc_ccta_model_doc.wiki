@@ -26,8 +26,8 @@ File location: `main/indivTourData_<iteration>.csv`
 | num_ob_stops | Number of out-bound stops on the tour (from home for all tours except at work; from work for at work tours) | Integer |   |
 | num_ib_stops | Number of in-bound stops on the tour (to home for all tours except at work; to work for at work tours) | Integer |   |
 | avAvailable | Autonomous vehicle available, added in Travel Model 1.5 | Integer | |
-| dcLogsum | To document, added in Travel Model 1.5 | | |
-| sampleRate | To document, added in Travel Model 1.5 | | |
+| dcLogsum | Destination choice logsum | Float, 0 and up | |
+| sampleRate | Iteration sample rate | Float, 0 to 1 | |
 | origTaxiWait | To document, added in Travel Model 1.5 | | |
 | destTaxiWait | To document, added in Travel Model 1.5 | | |
 | origSingleTNCWait | To document, added in Travel Model 1.5 | | |
