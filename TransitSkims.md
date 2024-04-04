@@ -13,30 +13,27 @@ The **six line-haul mode combinations** are: (i) long-haul premium or commuter r
 
 -  **What is the "generic transit path"?** The generic skims are used by [Accessibility.job](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/skims/Accessibility.job) to create skims/accessibility.csv which is used by the auto ownership model. They do not necessarily represent the best transit impedance for each OD; they represent paths found in which all line-haul modes are treated equally i.e. having equal mode-specific perceived time factors. In comparison, the non-generic line-haul mode skims have mode-specific perceived time factors that are set to be lower for the given line-haul mode than other line-haul modes. The example below, which is an excerpt of [TransitSkims.job](https://github.com/BayAreaMetro/travel-model-one/blob/master/model-files/scripts/skims/TransitSkims.job#L258-L260), compares mode-specific perceived time factors for the generic “all transit treated equally” mode to “local bus” mode.
 
-> > Generic transit path example:
+<blockquote>
 
-> > `; all transit treated equally`
+- Generic transit path example:
+```
+; all transit treated equally
+; mode-specific perceived time factors
+; support loc bus, exp bus, ferry, lt rail, hvy rail, com rail
+token_modefac = 'modefac = 9*2.0, 70*1.0, 20*1.0, 10*1.0, 10*1.0, 10*1.0, 10*1.0'
+```
+The mode-specific perceived time factors are the same (1.0) for all mode all modes, except for support -- access/egress/transfer -- which has a factor of 2.0.
 
-> > `; mode-specific perceived time factors` 
+- Local bus example:
+```
+; local bus or short-haul basic
+; mode-specific perceived time factors
+; support loc bus, exp bus, ferry, lt rail, hvy rail, com rail
+token_modefac = 'modefac = 9*2.0, 70*1.0, 20*1.5, 10*1.5, 10*1.5, 10*1.5, 10*1.5' 
+```
+The mode-specific perceived time factor for local bus is 1.0, and they are higher (1.5) for other modes.
 
-> > `; support loc bus exp bus ferry lt rail hvy rail com rail`
-
-> > `token_modefac = 'modefac = 9*2.0, 70*1.0, 20*1.0, 10*1.0, 10*1.0, 10*1.0, 10*1.0'`
-
-> > The mode-specific perceived time factors are the same (1.0) for all mode all modes, except for support -- access/egress/transfer -- which has a factor of 2.0.
-
-
-> > Local bus example:
-
-> > `; local bus or short-haul basic` 
-
-> > `; mode-specific perceived time factors`
-
-> > `;  support  loc bus  exp bus   ferry  lt rail  hvy rail  com rail`
-
-> > `token_modefac = 'modefac  =   9*2.0,  70*1.0,  20*1.5, 10*1.5,  10*1.5,   10*1.5,   10*1.5'`   
-
-> >  The mode-specific perceived time factor for local bus is 1.0, and they are higher (1.5) for other modes.
+</blockquote>
 
 Note that the skims themselves represent actual time and perceived time is only used for path building.
 
