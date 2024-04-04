@@ -20,7 +20,7 @@ File location: `main/personData_<iteration>.csv`
 | fp_choice | Free parking eligibility choice | Integer <ul><li>1 - person will park for free</li> <li>2 -person will pay to park</li></ul> | |
 | activity_pattern | Primary daily activity pattern | String <ul><li>M - mandatory</li> <li>N - non-mandatory</li> <li>H - home</li></ul> | |
 | imf_choice | Individual mandatory tour frequency | Integer <ul><li>1 - one work tour</li> <li>2 - two work tours</li> <li>3 - one school tour</li> <li>4 - two school tours</li> <li>5 - one work tour and one school tour</li></ul> | |
-| inmf_choice | Individual non-mandatory tour frequency | Integer, 1 to 96, see IndividualNonMandatoryTourFrequencyAlternatives.csv | |
+| inmf_choice | Individual non-mandatory tour frequency | Integer, 1 to 96, see `CTRAMP/model/IndividualNonMandatoryTourFrequencyAlternatives.csv` | |
 | workDCLogsum | Work destination choice logsum | Float, 0 and up | |
 | schoolDCLogsum | School destination choice logsum | Float, 0 and up | |
 | sampleRate | Iteration sample rate | Float, 0 to 1 | |
