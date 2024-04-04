@@ -6,6 +6,8 @@
 
 Person-specific results from the travel model simulation.
 
+File location: `main/personData_<iteration>.csv`
+
 | Name | Definition | Scale | Join with  |
 |---|---|---|---|
 | hh_id | Unique household ID number | Long integer, any value | All model files, [synthetic population household file](PopSynHousehold), [[Household]] |
