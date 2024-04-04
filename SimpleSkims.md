@@ -10,7 +10,7 @@ If travel between two points by the mode in question is not possible (or highly 
 
 For automobile travel, the time includes the network time plus the terminal time (the time needed to move from the automobile to the destination location); the transit time reflects the best path (in which all transit modes are considered) for each of the three access/egress combinations (walk-transit-walk, drive-transit-walk, and walk-transit-drive), with intra-zonal time missing (the mode choice model does not allow intra-zonal transit travel); and, the bicycle and walk times are based on assumed travel speeds (12 mph and 3 mph respectively, which are the same values used in the mode choice models) and the distance is based on the roadway network (with freeways and certain bridges removed). Time units are minutes.
 
-| Name | Definition | Join with &hellip; |
+| *Name* | *Definition* | *Join with &hellip;* |
 |---|---|---|
 | orig | Origin transportation analysis zone | [Shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
 | dest | Destination transportation analysis zone | [Shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
