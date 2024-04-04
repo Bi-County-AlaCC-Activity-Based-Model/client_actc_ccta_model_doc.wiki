@@ -25,3 +25,9 @@ File location: `main/jointTripData_<iteration>.csv`
 | num_participants | Number of participants on the tour | Integer, 2 and up |   |
 | tour_mode | Primary (though not necessarily used) travel mode for the tour | Integer, see [[TravelModes#tour-and-trip-modes]] |   |
 | tour_category | Tour category | String, "JOINT_NON_MANDATORY", which is the only type of joint tour currently modeled |   |
+| avAvailable | Does the household have an autonomous vehicle available for this tour? | Integer | |
+| dcLogsum | Destination choice logsum | Float, 0 and up | |
+| sampleRate | Iteration sample rate | Float, 0 to 1 | |
+| TaxiWait | | Float, 0 and up | |
+| singleTNCWait | | Float, 0 and up | |
+| sharedTNCWait | | Float, 0 and up | |
