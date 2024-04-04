@@ -27,7 +27,7 @@ File location: `main/indivTripData_<iteration>.csv`
 | tour_mode | Primary (though not necessarily used) travel mode for the tour | Integer, see [[TravelModes#tour-and-trip-modes]] |   |
 | tour_category | The type of tour for which this trip is a part | String <ul><li>AT_WORK</li> <li>INDIVIDUAL_NON_MANDATORY</li> <li>MANDATORY</li></ul> |   |
 | avAvailable | Does the household have an autonomous vehicle available for this tour? | |
-| sampleRate | This household represents 1/sampleRate households | Float | 
-| taxiWait | TBD | Float |
-| singleTNCWait | TBD | Float |
-| sharedTNCWait | TBD | Float |
+| sampleRate | Iteration sample rate. This household represents `1/sampleRate` households | Float, 0 to 1 | 
+| taxiWait | TBD | Float, 0 and up |
+| singleTNCWait | TBD | Float, 0 and up |
+| sharedTNCWait | TBD | Float, 0 and up |
