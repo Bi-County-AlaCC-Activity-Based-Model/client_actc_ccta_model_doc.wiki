@@ -3,6 +3,8 @@
 ----
 Simulation results specific to mandatory location decisions.
 
+File location: `main/wsLocResults_<iteration>.csv`
+
 | *Name* | *Definition* | *Scale* | *Join with &hellip;* |
 |---|---|---|---|
 | HHID | Unique household ID number | Long integer, any value | All model files, [synthetic population household file](PopSynHousehold) |
