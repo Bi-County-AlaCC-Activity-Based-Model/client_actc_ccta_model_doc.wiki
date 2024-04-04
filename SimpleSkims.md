@@ -31,7 +31,7 @@ For automobile travel, the time includes the network time plus the terminal time
 
 For automobile travel, the distance includes the centroid-to-centroid network distance; transit distance is not skimmed and, as such, not included; and, the bicycle and walk distances are based on the centroid-to-centroid roadway network distances (with freeways and certain bridges removed). Distance units are miles.
 
-| Name | Definition | Join with &hellip; |
+| *Name* | *Definition* | *Join with &hellip;* |
 |---|---|---|
 | orig | Origin transportation analysis zone | [Shape file](http://opendata.mtc.ca.gov/datasets/travel-analysis-zones) |
 | dest | Destination transportation analysis zone | [Shape file](http://opendata.mtc.ca.gov/datasets/travel-analysis-zones) |
@@ -49,7 +49,7 @@ For automobile travel, the distance includes the centroid-to-centroid network di
 
 For automobile travel, the cost includes bridge tolls, value (HOT-lane) tolls, and an assumed scenario-specific per mile operating cost; the two- and three-plus-occupancy automobile travel cost is scaled to distribute the costs to each traveler; the transit cost includes the transit fare; and, bicycle and walk travel are assumed to be free. Cost units are cents, expressed in year 2000 dollars.
 
-| Name | Definition | Join with &hellip; |
+| *Name* | *Definition* | *Join with &hellip;* |
 |---|---|---|
 | orig | Origin transportation analysis zone | [Shape file](http://opendata.mtc.ca.gov/datasets/travel-analysis-zones) |
 | dest | Destination transportation analysis zone | [Shape file](http://opendata.mtc.ca.gov/datasets/travel-analysis-zones) |
