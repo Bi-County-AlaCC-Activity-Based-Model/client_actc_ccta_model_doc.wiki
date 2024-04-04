@@ -11,7 +11,7 @@ File location: `landuse/tazData.csv`
 | ZONE | Transportation analysis zone | Integer, 1 to 6593 | Origins, destinations, [shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
 | DISTRICT | Superdistrict geographic designation | Integer, 1 to 35 |   |
 | SD | Superdistrict geographic designation (duplicate) | Integer, 1 to 35 |   |
-| COUNTY | County | Integer, 1 to 10 | 1=San Francisco; 2=San Mateo; 3=Santa Clara; 4=Alameda; 5=Contra Costa; 6=Solano; 7= Napa; 8=Sonoma; 9=Marin; 10=San Joaquin |
+| COUNTY | County | Integer, 1 to 10 | <ul><li>1 - San Francisco</li> <li>2 - San Mateo</li> <li>3 - Santa Clara</li> <li>4 - Alameda</li> <li>5 - Contra Costa</li> <li>6 - Solano</li> <li>7 - Napa</li> <li>8 - Sonoma</li> <li>9 - Marin</li> <li>10 - San Joaquin</li></ul> |
 | TOTHH | Total households | Integer, 0 and up |   |
 | HHPOP | Population living in households (as opposed to group quarters) | Integer, 0 and up |   |
 | TOTPOP | Total population | Integer, 0 and up |   |
@@ -40,12 +40,12 @@ File location: `landuse/tazData.csv`
 | OTHEMPN | Other employment (NAICS-based) | Integer, 0 and up |   |
 | PRKCST | Hourly parking rate paid by long-term (8-hours) parkers (year 2000 cents) | Float, 0.0 and up |   |
 | OPRKCST | Hourly parking rate paid by short-term parkers (year 2000 cents) | Float, 0.0 and up |   |
-| AREATYPE | Area type designation | Integer, 0=regional core, 1=central business district, 2=urban business, 3=urban, 4=suburban, 5=rural |   |
+| AREATYPE | Area type designation | Integer <ul><li>0 - regional core</li> <li>1 - central business district</li> <li>2 - urban business</li> <li>3 - urban</li> <li>4 - suburban</li> <li>5 - rural</li></ul> |   |
 | HSENROLL | High school students enrolled at schools in this TAZ | Float, 0.0 and up |   |
 | COLLFTE | College students enrolled full-time at colleges in this TAZ | Float, 0.0 and up |   |
 | COLLPTE | College students enrolled part-time at colleges in this TAZ | Float, 0.0 and up |   |
 | TERMINAL | Average time to travel from automobile storage location to origin/destination | Float, 0.0 and up |   |
-| TOPOLOGY | Topology (steepness) indicator | Integer, 1 - flat, 2 - in between, 3 - steep |   |
+| TOPOLOGY | Topology (steepness) indicator | Integer <ul><li>1 - flat</li> <li>2 - in between</li> <li>3 - steep</li></ul> |   |
 | ZERO | Placeholder (always zero) | Integer, 0 |   |
 
 
