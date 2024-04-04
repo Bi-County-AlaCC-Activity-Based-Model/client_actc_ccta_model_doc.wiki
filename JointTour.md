@@ -27,4 +27,8 @@ File location: `main/jointTourData_<iteration>.csv`
 | dcLogsum | Destination choice logsum | Float, 0 and up | |
 | sampleRate | Iteration sample rate | Float, 0 to 1 | |
 | origTaxiWait | | Float, 0 and up | |
+| destTaxiWait | | Float, 0 and up | |
+| origSingleTNCWait | | Float, 0 and up | |
+| destSingleTNCWait | | Float, 0 and up | |
+| origSharedTNCWait | | Float, 0 and up | |
 | destSharedTNCWait | | Float, 0 and up | |
