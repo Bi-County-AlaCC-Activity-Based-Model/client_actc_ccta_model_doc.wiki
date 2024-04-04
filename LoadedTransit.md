@@ -19,15 +19,15 @@ And, finally, separate bundles of transit services are packaged together to crea
 The travel model generates demand estimates by time of day, access/egress category, and path category. Five time categories times three access/egress categories times five path categories results in a total of seventy-five assignment results.
 
 
-| *Name* | *Definition* | *Scale* |
-|---|---|---|
-| NAME | The text name assigned to each transit route. The prefix of the name typically denotes the line's TransitMode. Note that each route pattern is designated as a separate line. | String |
-| MODE | Mode of this specific line (a complete list of [[TransitModes]] is available here) | Integer, 1 and up |
-| OWNER | Intended to be the designated operating agency; it is not used consistently by MTC | N/A |
-| FREQUENCY | Headway of this service during this time interval (e.g. a value of 15 means a transit vehicle arrives at every point on its route every 15 minutes) | Minutes, Float, 1 to 99.99 |
-| LINE TIME | Time it takes a transit vehicle to traverse the route | Minutes, Float, 0.0 and up |
-| LINE DIST | Route distance | Miles, Float, 0.0 and up |
-| TOTAL BOARDINGS | Route-level boardings for this time-of-day/access-egress/path combination | Integer, 0 and up |
-| PASSENGER MILES | Number of passenger miles (one passenger on the route for one mile is one passenger mile) | Float, 0.0 and up |
-| PASSENGER HOURS | Number of passenger hours (one passenger on the route for 30 minutes is one-half passenger hour) | Float, 0.0 and up |
-| PATH ID | Code identifying the demand segment in the form **TT_ACC_PTH_EGR**, where **TT** is the [[TimePeriods]] abbreviation; **ACC** and **EGR** are the access/egress abbreviations; and **PTH** is the three-letter path abbreviation | String |
+| *Name* | *Definition* | *Unit* | *Scale* |
+|---|---|---|---|
+| NAME | The text name assigned to each transit route. The prefix of the name typically denotes the line's TransitMode. Note that each route pattern is designated as a separate line. |  | String |
+| MODE | Mode of this specific line (a complete list of [[TransitModes]] is available here) | | Integer, 1 and up |
+| OWNER | Intended to be the designated operating agency; it is not used consistently by MTC | | N/A |
+| FREQUENCY | Headway of this service during this time interval (e.g. a value of 15 means a transit vehicle arrives at every point on its route every 15 minutes) | Minutes | Float, 1 to 99.99 |
+| LINE TIME | Time it takes a transit vehicle to traverse the route | Minutes | Float, 0.0 and up |
+| LINE DIST | Route distance | Miles | Float, 0.0 and up |
+| TOTAL BOARDINGS | Route-level boardings for this time-of-day/access-egress/path combination | | Integer, 0 and up |
+| PASSENGER MILES | Number of passenger miles (one passenger on the route for one mile is one passenger mile) | | Float, 0.0 and up |
+| PASSENGER HOURS | Number of passenger hours (one passenger on the route for 30 minutes is one-half passenger hour) | | Float, 0.0 and up |
+| PATH ID | Code identifying the demand segment in the form **TT_ACC_PTH_EGR**, where **TT** is the [[TimePeriods]] abbreviation; **ACC** and **EGR** are the access/egress abbreviations; and **PTH** is the three-letter path abbreviation | | String |
