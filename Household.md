@@ -15,7 +15,9 @@ File location: `main/householdData_<iteration>.csv`
 | walk_subzone | Walk to transit sub-zone (not located in space) | Integer, 0 - cannot walk to transit; 1 - short-walk to transit; 2 - long-walk to transit |   |
 | income | Annual household income ($2000) | Integer, 0 and up |   |
 | autos | Household automobiles | Integer |   |
+| cdap_pattern | | | |
 | jtf_choice | Number and type of household joint tours | Integer, -4 - no joint tours, only pre-school children leave household; -3 - no joint tours, fewer than 2 people leave household; -2 - no joint tours, single person hh; 1 - no joint tours; 2 - 1 shop (S); 3 - 1 maintenance (M); 4 - 1 eating out (E); 5 - 1 visiting family/friends (V); 6 - 1 discretionary (D); 7 - 2 shop (SS); 8 - 1 shop, 1 maintenance (SM); 9 - 1 shop, 1 eating out (SE); 10 - 1 shop, 1 visit (SV); 11 - 1 shop, 1 discretionary (SD); 12 - 2 maintenance (MM); 13 - 1 maintenance, 1 eating out (ME); 14 - 1 maintenance, 1 visit (MV); 15 - 1 maintenance, 1 discretionary (MD); 16 - 2 eating out; 17 - 1 eating out, 1 visit (EV); 18 - 1 eating out, 1 discretionary (ED); 19 - 2 visiting; 20 - 1 visit, 1 discretionary; 21 - 2 discretionary |   |
+| jtf_pattern | | | |
 | size | Number of persons in the household | Integer, 1 and up |   |
 | workers | Number of full- or part-time workers in the household | Integer, 0 and up |   |
 | auto_suff | Incorrectly coded; ignore<span style="white-space: pre;"> </span> |   |   |
@@ -41,4 +43,5 @@ File location: `main/householdData_<iteration>.csv`
 | stl_rn | Random number for stop location choice model | Integer, any value |   |
 | humanVehicles | Household automobiles, human-driven. [(New in TM1.5)](https://github.com/BayAreaMetro/modeling-website/wiki/TravelModel1.5#Model_Outputs) | Integer, 0 and up | |
 | autonomousVehicles | Household automobiles, autonomous. [(New in TM1.5)](https://github.com/BayAreaMetro/modeling-website/wiki/TravelModel1.5#Model_Outputs) | Integer, 0 and up | |
+| sampleRate | Iteration sample rate | Float, 0 to 1 | |
  
