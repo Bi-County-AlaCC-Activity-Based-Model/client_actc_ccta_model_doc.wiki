@@ -6,6 +6,8 @@
 
 Household-specific results from the travel model simulation.
 
+File location: `main/householdData_<iteration>.csv`
+
 | Name | Definition | Scale | Join with &hellip; |
 |---|---|---|---|
 | hh_id | Unique household ID number | Integer, any value | All model files, <a href="/foswiki/bin/view/Main/PopSynHousehold" target="_blank" title="Household file from Population Synthesizer">synthetic population household file</a> |
