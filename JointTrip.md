@@ -11,7 +11,7 @@ File location: `main/jointTripData_<iteration>.csv`
 | hh_id | Unique household ID number | Long integer, any value | All model files, [synthetic population household file](PopSynHousehold) |
 | tour_id | Joint tour number unique to the household | Integer, 0 or 1 (0 represents first joint tour, 1 represents the second if there are two) | [[JointTour]] |
 | stop_id | Stop number unique to half tour | Integer, in order of trips; -1 if this is a half tour |   |
-| inbound | Inbound stop indicator | Dummy, 1 if the stop is on the inbound leg of the tour, 0 otherwise |   |
+| inbound | Inbound stop indicator | Dummy <ul><li>1 if the stop is on the inbound leg of the tour</li> <li>0 otherwise</li></ul> |   |
 | tour_purpose | Purpose of the joint tour | String <ul><li>eatout</li> <li>othdiscr</li> <li>othmaint</li> <li>shopping</li> <li>social</li></ul> |   |
 | orig_purpose | Purpose at the origin end of the trip | String <ul><li>Home</li> <li>eatout</li> <li>othdiscr</li> <li>othmaint</li> <li>shopping</li> <li>social</li></ul> |   |
 | dest_purpose | Purpose at the destination end of the trip | String <ul><li>Home</li> <li>eatout</li> <li>othdiscr</li> <li>othmaint</li> <li>shopping</li> <li>social</li></ul> |   |
