@@ -8,7 +8,7 @@ Household-specific results from the travel model simulation.
 
 File location: `main/householdData_<iteration>.csv`
 
-| Name | Definition | Scale | Join with &hellip; |
+| *Name* | *Definition* | *Scale* | *Join with &hellip;* |
 |---|---|---|---|
 | hh_id | Unique household ID number | Integer, any value | All model files, <a href="/foswiki/bin/view/Main/PopSynHousehold" target="_blank" title="Household file from Population Synthesizer">synthetic population household file</a> |
 | taz | Transportation analysis zone of home location | Integer, 1 to 6593 | <a href="https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f" target="_blank" title="TAZ map">Shape file</a> |
