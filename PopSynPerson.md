@@ -8,7 +8,7 @@ The population synthesizer generates a [household file](PopSynHousehold) and thi
 
 File location: `popsyn/personFile.<year>.csv`
 
-| Name | Definition | Scale | Join with &hellip; |
+| *Name* | *Definition* | *Scale* | *Join with &hellip;* |
 |------|------------|-------|--------------|
 | HHID | Unique household ID number | Integer, any value | All model files, [synthetic population household file](PopSynHousehold) |
 | PERID | Unique person ID number | Integer, any value | Model files specific to persons and individual travel |
