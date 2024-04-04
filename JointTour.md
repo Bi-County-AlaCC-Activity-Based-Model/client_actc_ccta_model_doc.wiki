@@ -23,3 +23,8 @@ File location: `main/jointTourData_<iteration>.csv`
 | tour_mode | Primary (though not necessarily used) travel mode for the tour | Integer, see [[TravelModes#tour-and-trip-modes]] |   |
 | num_ob_stops | Number of out-bound (from home) stops on the tour | Integer, 0 and up |   |
 | num_ib_stops | Number of in-bound (to home) stops on the tour | Integer, 0 and up |   |
+| avAvailable | Does the household have an autonomous vehicle available for this tour? | Integer | |
+| dcLogsum | Destination choice logsum | Float, 0 and up | |
+| sampleRate | Iteration sample rate | Float, 0 to 1 | |
+| origTaxiWait | | Float, 0 and up | |
+| destSharedTNCWait | | Float, 0 and up | |
