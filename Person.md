@@ -21,4 +21,63 @@ File location: `main/personData_<iteration>.csv`
 | activity_pattern | Primary daily activity pattern | String, "M" - mandatory; "N" - non-mandatory; "H" - home | |
 | imf_choice | Individual mandatory tour frequency | Integer, 1 - one work tour; 2 - two work tours; 3 - one school tour; 4 - two school tours; 5 - one work tour and one school tour | |
 | inmf_choice | Individual non-mandatory tour frequency | Integer, 1 to 96, see IndividualNonMandatoryTourFrequencyAlternatives.csv | |
-| wfh_choice | Works from home choice. | Int, 0 - non-worker or workers who don't work from home; 1 - workers who work from home. Added in Travel Model 1.6. |
+| workDCLogsum | Work destination choice logsum | Float, 0 and up | |
+| schoolDCLogsum | School destination choice logsum | Float, 0 and up | |
+| sampleRate | Iteration sample rate | Float, 0 to 1 | |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
