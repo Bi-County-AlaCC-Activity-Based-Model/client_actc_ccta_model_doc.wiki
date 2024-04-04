@@ -5,7 +5,7 @@ Simulation results specific to mandatory location decisions.
 
 | *Name* | *Definition* | *Scale* | *Join with &hellip;* |
 |---|---|---|---|
-| HHID | Unique household ID number | Long integer, any value | All model files,[synthetic population household file](PopSynHousehold) |
+| HHID | Unique household ID number | Long integer, any value | All model files, [synthetic population household file](PopSynHousehold) |
 | HomeTAZ | Home transportation analysis zone | Integer, 1 to 6593 | [Shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
 | HomeSubZone | Walk to transit home sub-zone (not located in space) | Integer <ul><li>0 - cannot walk to transit</li> <li>1 - short-walk to transit</li> <li>2 - long-walk to transit</li></ul> | |
 | Income | Annual household income ($2000) | Integer, 0 and up | |
