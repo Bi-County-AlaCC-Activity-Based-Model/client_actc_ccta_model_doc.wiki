@@ -4,6 +4,8 @@
 
 Simulation results specific to joint trip decisions. Joint travel is defined in the model structure as two or more individuals from the same household making a complete travel tour together.
 
+File location: `main/jointTripData_<iteration>.csv`
+
 | *Name* | *Definition* | *Scale* | *Join with &hellip;* |
 |---|---|---|---|
 | hh_id | Unique household ID number | Long integer, any value | All model files, [synthetic population household file](PopSynHousehold) |
