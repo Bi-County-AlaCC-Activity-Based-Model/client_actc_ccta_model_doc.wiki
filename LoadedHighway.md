@@ -20,12 +20,12 @@ The token **YYY** is a two-or-three letter string indicating the vehicle class i
 
 To view the network in a GIS software package, use the following projection: UTM NAD 1983 ZONE 10N. [[See example arcpy code here.|https://github.com/BayAreaMetro/travel-model-one/commit/7958ae09449c7a2c33fa6851fc4a0ac6dec25fa4]]
 
-| *Name* | *Definition* | *Scale* |
-|---|---|---|
-| CTIM**XX** | Congested travel time (time-of-day specific) | Minutes, Float, 0 and up |
-| CSPD**XX** | Congested travel speed (time-of-day specific) | Miles per hour, Float 0 and up |
-| VC**XX** | Volume-to-capacity ratio (time-of-day specific) | Ratio, Float, 0 and up |
-| VOL**XX**_**YYY** | Vehicle volume (time-of-day and vehicle-class specific) | Vehicles, Float, 0 and up |
-| DELAY**XX** | Link-specific delay, which is the difference between the congested travel time and the free flow travel time (time-of-day specific) | Vehicle Hours, Float, 0 and up |
-| VMT**XX** | Link-specific vehicle-miles traveled, which is the link volume times the link distance (time-of-day specific) | Vehicle-miles, Float, 0 and up |
-| VHT**XX** | Link-specific vehicle-hours traveled, which is the link volume times the link travel time (time-of-day specific) | Vehicle-hours, Float, 0 and up |
+| *Name* | *Definition* | *Unit* | *Scale* |
+|---|---|---|---|
+| CTIM**XX** | Congested travel time (time-of-day specific) | Minutes | Float, 0 and up |
+| CSPD**XX** | Congested travel speed (time-of-day specific) | Miles per hour | Float 0 and up |
+| VC**XX** | Volume-to-capacity ratio (time-of-day specific) | Ratio | Float, 0 and up |
+| VOL**XX**_**YYY** | Vehicle volume (time-of-day and vehicle-class specific) | Vehicles | Float, 0 and up |
+| DELAY**XX** | Link-specific delay, which is the difference between the congested travel time and the free flow travel time (time-of-day specific) | Vehicle Hours | Float, 0 and up |
+| VMT**XX** | Link-specific vehicle-miles traveled, which is the link volume times the link distance (time-of-day specific) | Vehicle-miles | Float, 0 and up |
+| VHT**XX** | Link-specific vehicle-hours traveled, which is the link volume times the link travel time (time-of-day specific) | Vehicle-hours | Float, 0 and up |
