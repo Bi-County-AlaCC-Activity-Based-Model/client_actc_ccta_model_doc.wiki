@@ -4,6 +4,8 @@
 
 Identical CSV and DBF versions of this file are used by the travel model.  See also [[InflationAssumptions]]
 
+File location: `landuse/tazData.csv`
+
 | *Name* | *Definition* | *Scale* | *Join with &hellip;* |
 |--------|--------------|---------|----------------------|
 | ZONE | Transportation analysis zone | Integer, 1 to 6593 | Origins, destinations, [shape file](https://mtc.maps.arcgis.com/home/item.html?id=b85ba4d43f9843128d3542260d9a2f1f) |
