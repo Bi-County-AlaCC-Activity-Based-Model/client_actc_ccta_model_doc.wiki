@@ -18,6 +18,7 @@ And, finally, separate bundles of transit services are packaged together to crea
 1. Local bus, light rail, ferry, express bus, heavy rail, and _commuter rail service_ (all transit modes), abbreviated _COM_.
 The travel model generates demand estimates by time of day, access/egress category, and path category. Five time categories times three access/egress categories times five path categories results in a total of seventy-five assignment results.
 
+File location: `trn/trnline.csv`
 
 | *Name* | *Definition* | *Unit* | *Scale* |
 |---|---|---|---|
