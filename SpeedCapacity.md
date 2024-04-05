@@ -6,6 +6,8 @@
 
 MTC uses area type and facility type specific free flow travel speed and roadway capacity assumptions. The assumed quantities are shown in the table below.
 
+File location `CTRAMP/scripts/block/SpdCap_Lookup.DAT`
+
 | *Area Type* | *Facility Type* | *Free-flow Speed (miles per hour)* | *Capacity (passenger cars per hour per lane)* |
 |--|--|--|--|
 | 0 (Regional core) | 1 (Freeway-to-freeway connector) | 40 | 1850 |
