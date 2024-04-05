@@ -6,7 +6,7 @@
 
 MTC uses area type and facility type specific free flow travel speed and roadway capacity assumptions. The assumed quantities are shown in the table below.
 
-File location `CTRAMP/scripts/block/SpdCap_Lookup_before_2030.DAT`
+File location: `CTRAMP/scripts/block/SpdCap_Lookup_before_2030.DAT`
 
 | *Area Type* | *Facility Type* | *Free-flow Speed (miles per hour)* | *Capacity (passenger cars per hour per lane)* |
 |--|--|--|--|
