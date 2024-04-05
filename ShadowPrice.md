@@ -6,6 +6,8 @@ The mandatory destination choice models limit the number of workers (or students
 
 The table below defines each of the columns in the shadow pricing output files. Note that the below columns are written for the following trip purposes (substitute these names for &lt;purpose&gt;): work_low, work_med, work_high, work_very_high, university, school_high, school_grade.
 
+File location: `main/ShadowPricing_<iteration>.csv`
+
 | *Name* | *Definition* |
 |------|------------|
 | alt | A unique identifier of the alternative considered in the destination choice model. The alternative is a unique zone/sub-zone combination. |
