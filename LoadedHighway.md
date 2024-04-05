@@ -20,6 +20,8 @@ The token **YYY** is a two-or-three letter string indicating the vehicle class i
 
 To view the network in a GIS software package, use the following projection: UTM NAD 1983 ZONE 10N. [[See example arcpy code here.|https://github.com/BayAreaMetro/travel-model-one/commit/7958ae09449c7a2c33fa6851fc4a0ac6dec25fa4]]
 
+File location: `hwy/iter<iteration>/avgload5period.net`
+
 | *Name* | *Definition* | *Unit* | *Scale* |
 |---|---|---|---|
 | CTIM**XX** | Congested travel time (time-of-day specific) | Minutes | Float, 0 and up |
