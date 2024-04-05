@@ -8,49 +8,59 @@ MTC uses area type and facility type specific free flow travel speed and roadway
 
 File location: `CTRAMP/scripts/block/SpdCap_Lookup_before_2030.DAT`
 
-| *Area Type* | *Facility Type* | *Free-flow Speed (miles per hour)* | *Capacity (passenger cars per hour per lane)* |
-|--|--|--|--|
-| 0 (Regional core) | 1 (Freeway-to-freeway connector) | 40 | 1850 |
-| 1 (Central business district)<span style="white-space: pre;"> </span> | 1 | 40 | 1850 |
-| 2 (Urban business) | 1 | 45 | 1950 |
-| 3 (Urban) | 1 | 45 | 1950 |
-| 4 (Suburban) | 1 | 50 | 2000 |
-| 5 (Rural) | 1 | 50 | 2000 |
-| 0 (Regional core) | 2 (Freeway) | 55 | 2050 |
-| 1 (Central business district) | 2 | 55 | 2050 |
-| 2 (Urban business) | 2 | 60 | 2100 |
-| 3 (Urban) | 2 | 60 | 2100 |
-| 4 (Suburban) | 2 | 65 | 2150 |
-| 5 (Rural) | 2 | 65 | 2150 |
-| 0 (Regional core) | 3 (Expressway) | 40 | 1450 |
-| 1 (Central business district) | 3 | 40 | 1450 |
-| 2 (Urban business) | 3 | 45 | 1600 |
-| 3 (Urban) | 3 | 45 | 1600 |
-| 4 (Suburban) | 3 | 50 | 1650 |
-| 5 (Rural) | 3 | 55 | 1650 |
-| 0 (Regional core) | 4 (Collector) | 10 | 600 |
-| 1 (Central business district) | 4 | 15 | 650 |
-| 2 (Urban business) | 4 | 20 | 700 |
-| 3 (Urban) | 4 | 25 | 700 |
-| 4 (Suburban) | 4 | 30 | 900 |
-| 5 (Rural) | 4 | 35 | 950 |
-| 0 (Regional core) | 5 (Freeway ramp) | 30 | 1450 |
-| 1 (Central business district) | 5 | 30 | 1500 |
-| 2 (Urban business) | 5 | 35 | 1550 |
-| 3 (Urban) | 5 | 35 | 1550 |
-| 4 (Suburban) | 5 | 40 | 1550 |
-| 5 (Rural) | 5 | 40 | 1550 |
-| All (0 through 5) | 6 (Centroid connector/dummy link) | 18 | Infinite |
-| 0 (Regional core) | 7 (Major arterial) | 20 | 900 |
-| 1 (Central business district) | 7 | 25 | 950 |
-| 2 (Urban business) | 7 | 30 | 1000 |
-| 3 (Urban) | 7 | 30 | 1000 |
-| 4 (Suburban) | 7 | 35 | 1050 |
-| 5 (Rural) | 7 | 40 | 1050 |
-| 0 (Regional core) | 8 (Managed Freeway) | 55 | 2150 |
-| 1 (Central business district) | 8 | 55 | 2150 |
-| 2 (Urban business) | 8 | 60 | 2200 |
-| 3 (Urban) | 8 | 60 | 2200 |
-| 4 (Suburban) | 8 | 65 | 2250 |
-| 5 (Rural) | 8 | 65 | 2250 |
-| All (0 through 5) | 9 (Special facility) | Varies | Varies |
+| *CapClass* | *Capacity (passenger cars per hour per lane)* | *Free-flow Speed (miles per hour)* | 
+|--|--|--|
+| 1 | 2050 | 55 |
+| 2 | 1450 | 40 |
+| 3 | 1450 | 30 |
+| 4 | 900 | 20 |
+| 5 | 900 | 20 |
+| 6 | 600 | 15 |
+| 7 | 600 | 12 |
+| 8 | 2050 | 18 |
+| 11 | 2050 | 55 |
+| 12 | 1450 | 40 |
+| 13 | 1500 | 30 |
+| 14 | 950 | 25 |
+| 15 | 950 | 25 |
+| 16 | 650 | 17 |
+| 17 | 650 | 15 |
+| 18 | 2050 | 18 |
+| 21 | 2100 | 60 |
+| 22 | 1600 | 45 |
+| 23 | 1550 | 35 |
+| 24 | 1000 | 30 |
+| 25 | 1000 | 30 |
+| 26 | 700 | 22 |
+| 27 | 700 | 20 |
+| 28 | 700 | 18 |
+| 31 | 2100 | 60 |
+| 32 | 1600 | 45 |
+| 33 | 1550 | 35 |
+| 34 | 1000 | 35 |
+| 35 | 1000 | 35 |
+| 36 | 700 | 27 |
+| 37 | 700 | 25 |
+| 38 | 2100 | 18 |
+| 41 | 2150 | 65 |
+| 42 | 1650 | 50 |
+| 43 | 1550 | 40 |
+| 44 | 1050 | 35 |
+| 45 | 1050 | 35 |
+| 46 | 900 | 27 |
+| 47 | 900 | 25 |
+| 48 | 2150 | 18 |
+| 51 | 2150 | 65 |
+| 52 | 1650 | 55 |
+| 53 | 1550 | 40 |
+| 54 | 1050 | 40 |
+| 55 | 1050 | 40 |
+| 56 | 950 | 32 |
+| 57 | 950 | 30 |
+| 58 | 2150 | 18 |
+| 99 | 0 | 10 |
+| 109 | 0 | 10 |
+| 119 | 0 | 10 |
+| 129 | 0 | 10 |
+| 139 | 0 | 10 |
+| 149 | 0 | 10 |
