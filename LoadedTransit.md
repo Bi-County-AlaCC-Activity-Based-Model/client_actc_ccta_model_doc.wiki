@@ -22,7 +22,7 @@ File location: `trn/trnline.csv`
 
 | *Name* | *Definition* | *Unit* | *Scale* |
 |---|---|---|---|
-| NAME | The text name assigned to each transit route. The prefix of the name typically denotes the line's TransitMode. Note that each route pattern is designated as a separate line. |  | String |
+| NAME | The text name assigned to each transit route, following the structure `<operator>_<route_id>_<tod>_<direction>_<shape_id>`. Note that each route pattern by time period is designated as a separate line. | | String |
 | MODE | Mode of this specific line (a complete list of [[TransitModes]] is available here) | | Integer, 1 and up |
 | OWNER | Intended to be the designated operating agency; it is not used consistently by MTC | | N/A |
 | FREQUENCY | Headway of this service during this time interval (e.g. a value of 15 means a transit vehicle arrives at every point on its route every 15 minutes) | Minutes | Float, 1 to 99.99 |
