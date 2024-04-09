@@ -28,9 +28,9 @@ File location: `main/indivTourData_<iteration>.csv`
 | avAvailable | Autonomous vehicle available, added in Travel Model 1.5 | Integer | |
 | dcLogsum | Destination choice logsum | Float, 0 and up | |
 | sampleRate | Iteration sample rate | Float, 0 to 1 | |
-| origTaxiWait | To document, added in Travel Model 1.5 | | |
-| destTaxiWait | To document, added in Travel Model 1.5 | | |
-| origSingleTNCWait | To document, added in Travel Model 1.5 | | |
-| destSingleTNCWait | To document, added in Travel Model 1.5 | | |
-| origSharedTNCWait | To document, added in Travel Model 1.5 | | |
-| destSharedTNCWait | To document, added in Travel Model 1.5 | | |
+| origTaxiWait | To document, added in Travel Model 1.5 | Float, 0 and up | |
+| destTaxiWait | To document, added in Travel Model 1.5 | Float, 0 and up | |
+| origSingleTNCWait | To document, added in Travel Model 1.5 | Float, 0 and up | |
+| destSingleTNCWait | To document, added in Travel Model 1.5 | Float, 0 and up | |
+| origSharedTNCWait | To document, added in Travel Model 1.5 | Float, 0 and up | |
+| destSharedTNCWait | To document, added in Travel Model 1.5 | Float, 0 and up | |
