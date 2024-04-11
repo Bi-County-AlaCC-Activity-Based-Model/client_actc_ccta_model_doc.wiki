@@ -6,6 +6,8 @@ The basic premise is that we start with a base network (representing 2015), laye
 
 ## 0. [Software Environment Setup](Software-Environment-Setup)
 
-## 1. [Roadway Network Coding](Roadway-Network-Coding)
+## 1. [Create Network Scenario](Create-Network-Scenario)
 
-## 2. [Transit Network Coding](Transit-Network-Coding)
+## 2. [Roadway Network Coding](Roadway-Network-Coding)
+
+## 3. [Transit Network Coding](Transit-Network-Coding)
