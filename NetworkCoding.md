@@ -2,8 +2,6 @@ This is a step-by-step guide for AlaCC model users who want to build or modify t
 
 The basic premise is that we start with a base network (representing 2015), layer network projects on top of that, and output networks representing future years.
 
-[[https://github.com/BayAreaMetro/modeling-website/blob/master/assets/NetBuildingFuture.png|alt=Building a Future]]
-
 ## 0. [Software Environment Setup](Software-Environment-Setup)
 
 ## 1. [Create Network Scenario](Create-Network-Scenario)
