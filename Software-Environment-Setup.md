@@ -25,3 +25,15 @@ Below are the step-by-step instructions on how to set up a python virtual enviro
   git checkout bicounty_emme
   pip install -e .
   ```
+
+## Test if the environment was set up successfully
+
+- **(Optional)** Install [Visual Studio Code (VSCode)](https://code.visualstudio.com/)
+- Create a Jupyter Notebook and select the previously created environment `<environment_name>` as the [kernal](https://code.visualstudio.com/docs/datascience/jupyter-kernel-management).
+- Run the code snippet below to validate that the environment was set up successfully.
+  ```
+  import network_wrangler
+  import lasso
+  ```
+
+
