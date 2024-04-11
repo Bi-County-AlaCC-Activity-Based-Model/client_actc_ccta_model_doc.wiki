@@ -5,9 +5,9 @@ Below are the step-by-step instructions on how to set up a python virtual enviro
 - install [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) to manage python environment
 - in anaconda prompt, create environment using the commands below:
   ```
-  conda config --add channels conda-forge
-  conda create python=3.7 rtree geopandas folium osmnx -n <environment_name>
+  conda create python=3.7 rtree geopandas folium -n <environment_name>
   conda activate <environment_name>
+  conda install -c conda-forge osmnx
   ```
 - clone and install Network Wrangler [bicounty branch](https://github.com/wsp-sag/network_wrangler/tree/bicounty) from GitHub:
   ```
