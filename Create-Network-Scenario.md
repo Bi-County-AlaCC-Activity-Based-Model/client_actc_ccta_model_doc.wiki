@@ -2,7 +2,7 @@
 
 ***
 
-he Bi-county model network scenarios are managed using [Network Wrangler](https://github.com/wsp-sag/Lasso/tree/bicounty_emme), a Python library that allows for the management of travel model network scenarios. It can operate on networks that are stored in the 'standard network' format, create scenarios, and apply changes to the scenario network using project cards. [Lasso](https://github.com/wsp-sag/Lasso/tree/bicounty_emme), another Python library that works as a wrapper around Network Wrangler, handles model-specific settings and functionalities.
+The Bi-county model network scenarios are managed using [Network Wrangler](https://github.com/wsp-sag/Lasso/tree/bicounty_emme), a Python library that allows for the management of travel model network scenarios. It can operate on networks that are stored in the 'standard network' format, create scenarios, and apply changes to the scenario network using project cards. [Lasso](https://github.com/wsp-sag/Lasso/tree/bicounty_emme), another Python library that works as a wrapper around Network Wrangler, handles model-specific settings and functionalities.
 
 Standard network is a general network format that is software agnostic and can be converted into multiple proprietary mainstream transportation modeling software formats. 
 Standard roadway network consists of 3 files that together describe roadway information: `links.json`, `shapes.geojson`, and `nodes.geojson`.
