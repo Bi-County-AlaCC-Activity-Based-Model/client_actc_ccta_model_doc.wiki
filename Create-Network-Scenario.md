@@ -1,3 +1,7 @@
+[[Home]] > [[TravelModel]] > [[UsersGuide]] > [[NetworkCoding]] > [[Create Network Scenario]]
+
+***
+
 The Bi-county model network scenarios are managed using Network Wrangler, a Python library that allows for the management of travel model network scenarios. It can operate on networks that are stored in the 'standard network' format, create scenarios, and apply changes to the scenario network using project cards. `Lasso`, another Python library that works as a wrapper around Network Wrangler, handles model-specific settings and functionalities.
 
 Standard network is a general network format that is software agnostic and can be converted into multiple proprietary mainstream transportation modeling software formats. 
