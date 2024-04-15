@@ -1,3 +1,7 @@
+[[Home]] > [[TravelModel]] > [[UsersGuide]] > [[NetworkCoding]] > [[Software Environment Setup]]
+
+***
+
 ## Setting the python environment for the first time
 
 Below are the step-by-step instructions on how to set up a python virtual environment dedicated for the project use.
