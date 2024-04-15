@@ -1,4 +1,4 @@
-The table below listed out typical roadway project types and associated example project cards.
+The table below shows typical roadway project types and associated example project cards.
   | *Category* | *Use Case* | *Project Card Creation Instructions* | *Example Project Card* |
   | --- | --- | --- | --- |
   | Roadway Property Change | When there are any roadway link attribute changes, for example, roadway widening, access restriction, or transit-related roadway treatments. | List out the `model_link_id` for all links with attribute changes, and set the corresponding values in the property section. | <ul><li>*year_2020_broadway_brt.yml*</li> <li>*year_2020_richmond_san_rafael_bridge_access_improvement*</li></ul> |
