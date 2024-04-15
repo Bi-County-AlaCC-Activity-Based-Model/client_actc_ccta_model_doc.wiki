@@ -1,3 +1,7 @@
+[[Home]] > [[TravelModel]] > [[UsersGuide]] > [[NetworkCoding]] > [[Transit Network Coding]]
+
+***
+
 Transit projects are more complicated than roadway projects. Instead of changing the standard roadway network, transit project cards make changes to the standard transit network. The standard transit network is stored in a 'GTFS-like' format, which follows the general format and file structures of the [GTFS](https://gtfs.org/), but with extra attributes that link transit to the underlying model roadway network, such as `model_node_id`.
 
 The table below shows typical transit project types and associated example project cards.
