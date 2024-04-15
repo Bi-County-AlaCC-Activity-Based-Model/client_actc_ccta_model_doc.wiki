@@ -19,13 +19,22 @@ Starting from a pre-processed base standard network, the major steps to create n
     transit_net = TransitNetwork.read(feed_path = <standard_network_dir>))
     ```
   - Attribute the network with attributes required by the model, such as the number of lanes, facility type, and use class.
-  - Create network scenario using the attributed standard network
+  - Create base network scenario using the attributed standard network
     ```python
-    curr_scenario = Scenario.create_scenario(
+    base_scenario = Scenario.create_scenario(
         base_scenario = {"road_net": roadway_net, "transit_net": transit_net}
     )
     ```
-  - Apply project cards
+  - Create an updated scenario and apply project cards. Note that this can be performed sequentially, meaning creating a scenario on top of another scenario and adding extra network changes.
+    ```python
+    update_scenario = Scenario.create_scenario(
+        base_scenario= base_scenario,
+        card_directory = extra_project_card_dir,
+        project_cards_list = [],
+        validate_project_cards=False
+    )
+    update_scenario.apply_all_projects()
+    ```
   - *(Optional)* Write out scenario pickle file for future use.
     ```python
     scenario_filename = os.path.join(data_dir, f'scenario_{scenario_year}.pickle')
