@@ -24,4 +24,10 @@ Oakland passenger forecasts from 2000 RASP and BART OAC EIS, converted to averag
 1999: 24,600
 2005: 35,100
 2020: 65,000
-The airpax demand is processed in the BCMAirports.job script to produce time -period specific trip tables for drive alone, HOV2 and 3+ and the same for tolled modes.
+The airpax demand is processed in the BCMAirports.job script to produce time -period specific trip tables for:
+ * Single-occupant vehicles;
+ * Two-occupant vehicles;
+ * Three-occupant vehicles;
+ * Single-occupant vehicles that are willing to pay a high-occupancy toll lane fee;
+ * Two-occupant vehicles that are willing to pay a high-occupancy toll lane fee; and,
+ * Three-occupant vehicles that are willing to pay a high-occupancy toll lane fee.
