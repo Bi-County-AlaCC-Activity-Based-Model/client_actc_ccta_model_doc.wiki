@@ -6,12 +6,16 @@ The MTC truck trip generation models are directly from the study "I-880 Intermod
 
 ## Friction Factors
 
-The trip distribution step uses a standard gravity model with a blended travel time impedance measure. This file sets the friction factors, which are vehicle type specific, using an ASCII fixed format text file with the following data:
+The trip distribution step uses a standard gravity model with a blended travel time impedance measure. This file sets the friction factors, which are vehicle type specific, using an ASCII fixed format text files. The the Ala-CC Bicounty Model, there are separate FF files for Internal-Internal, Internal-External trips, and one for Very Small Trucks. The FF for II trips come from MTC's Travel Model 1.5 configuration.
 * Travel time in minutes (integer, starting in column 1, left justified);
 * Friction factors for very small trucks (integer, starting in column 9, left justified);
 * Friction factors for small trucks (integer, starting in column 17, left justified);
 * Friction factors for medium trucks (integer, starting in column 25, left justified); and,
 * Friction factors for large trucks (integer, starting in column 33, left justified).
+
+## External Truck Trips and Special Generator
+
+The trip distribution step also uses two files for special generators for ports and truck trips to external stations.
 
 ## K-Factors
 
