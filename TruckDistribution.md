@@ -2,7 +2,7 @@
 
 ***
 
-MTC uses a simple three-step (generation, distribution, and assignment) commercial vehicle model to generate estimates of four types of commercial vehicles. The four vehicle types are very small (two-axle, four-tire), small (two-axle, six-tire), medium (three-axle), and large or combination trucks (four-or-more-axle).
+The MTC truck trip generation models are directly from the study "I-880 Intermodal Corridor Study: Truck Travel in the San Francisco Bay Area" prepared by Barton Aschman Associates, December 1992. Published by Caltrans District 4 and Alameda County. Trip generation coefficients are on page 223 of this report.The "NHB" trips are "non-home-based" trips, referred to as "linked" trips in the report.The "GAR" trips are "garage-based" trips, also called garage-based in the report.bIMPORTANT: Two-Axle trucks ("Small") are two-axle, six tire trucks,band exclude two-axle, four tire trucks ("Very Small"). In the variable names "P" is for Productions; "A" is for Attractions 3 is for three-axle trucks ("Medium")b4 is for four-plus axle "combination" trucks. The Alameda County model uses the MTC model for Very Small trucks but as of the P09 update replaces the MTC model for Small, Medium and Combo trucks with new models developed by Cambridge Systematics in 2009
 
 ## Friction Factors
 
