@@ -87,3 +87,42 @@ The following node attributes are included in the master network.
 |*FAREZONE* | Unique sequential fare zone ID for transit skimming and assignment | Integer
 |*TAP_ID* | Transit access point (TAP) associated connected to this node, <b>NOT USED IN THE MODE</b> | Integer
 |*PNR* | Park and Ride node (1=True, 2=False) | Integer
+
+
+#### TOLLBOOTH & TOLLSEG
+
+| *TOLLBOOTH* | *TOLLSEG* | *Definition* | *Opening Year (or anticipated) for Toll Collection* | *Project Card* |
+|-------------|-----------|--------------|-----------------------------------------------------|----------|
+| 1 | | Benicia-Martinez Bridge | [1962](https://en.wikipedia.org/wiki/Benicia%E2%80%93Martinez_Bridge#Historical_toll_rates) | [`year_2015_hov_lane_benicia_bridge_toll_plaza.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_hov_lane_benicia_bridge_toll_plaza.yml) |
+| 2 | | Carquinez Bridge | [1958](https://en.wikipedia.org/wiki/Carquinez_Bridge#Historical_toll_rates) | [`year_2015_carquinez_bridge_toll_plaza.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_carquinez_bridge_toll_plaza.yml) |
+| 3 | | Richmond Bridge | [1956](https://en.wikipedia.org/wiki/Richmond%E2%80%93San_Rafael_Bridge#Historical_toll_rates) | [`year_2015_richmond_bridge_toll_plaza.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_richmond_bridge_toll_plaza.yml) |
+| 4 | | Golden Gate Bridge | [1937](https://en.wikipedia.org/wiki/Golden_Gate_Bridge#Tolls) | [`year_2015_golden_gate_bridge_toll_plaza.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_golden_gate_bridge_toll_plaza.yml) |
+| 5 | | San Francisco/Oakland Bay Bridge | [1936](https://en.wikipedia.org/wiki/San_Francisco%E2%80%93Oakland_Bay_Bridge#Financing_and_tolls) | [`year_2015_hov_lane_bay_bridge_toll_plaza_segment_02.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_hov_lane_bay_bridge_toll_plaza_segment_02.yml), [`year_2015_hov_lane_bay_bridge_toll_plaza_segment_03.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_hov_lane_bay_bridge_toll_plaza_segment_03.yml) |
+| 6 | | San Mateo Bridge | [1929](https://en.wikipedia.org/wiki/San_Mateo%E2%80%93Hayward_Bridge#Historical_toll_rates) | [`year_2015_san_mateo_bridge_toll_plaza.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_san_mateo_bridge_toll_plaza.yml) |
+| 7 | | Dumbarton Bridge | [1927](https://en.wikipedia.org/wiki/Dumbarton_Bridge_(California)#Historical_toll_rates) | [`year_2015_dumbarton_bridge_toll_plaza.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_dumbarton_bridge_toll_plaza.yml) |
+| 8 | | Antioch Bridge | [1989](https://en.wikipedia.org/wiki/Antioch_Bridge#Historical_toll_rates) | [`year_2015_antioch_bridge.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_antioch_bridge.yml) |
+| 25 | | [I-680 Sunol Express Lanes Phase 1](https://511.org/driving/express-lanes/i-680-sunol-express-lane) *Southbound* | | |
+| 25 | 1 | Andrade Rd to Washington Blvd | September 2010 | |
+| 25 | 2 | Washington Blvd to Mission Blvd | September 2010 | |
+| 25 | 3 | Mission Blvd to SR 237 | September 2010 | |
+| 28 | | [I-580 Express Lanes](https://www.alamedactc.org/programs-projects/expresslanesops/580expresslanes/) *Eastbound* | | |
+| 28 | 1 | Hacienda Dr to Airway Blvd | February 2016 | [`year_2016_managed_lane_i580e_segment_01_hacienda_drive_to_airway_blvd.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580e_segment_01_hacienda_drive_to_airway_blvd.yml), [`year_2016_managed_lane_i580e_segment_02_hacienda_drive_to_airway_blvd.yml`](year_2016_managed_lane_i580e_segment_02_hacienda_drive_to_airway_blvd.yml) |
+| 28 | 2 | Airway Blvd to Livermore Ave | February 2016 | [`year_2016_managed_lane_i580e_airway_blvd_to_livermore_ave.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580e_airway_blvd_to_livermore_ave.yml) |
+| 28 | 3 | Livermore Ave to Vasco Rd | February 2016 | [`year_2016_managed_lane_i580e_segment_01_livermore_ave_to_vasco_road.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580e_segment_01_livermore_ave_to_vasco_road.yml), [`year_2016_managed_lane_i580e_segment_02_livermore_ave_to_vasco_road.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580e_segment_02_livermore_ave_to_vasco_road.yml) |
+| 28 | 4 | Vasco Rd to Greenville Rd | February 2016 | [`year_2016_managed_lane_i580e_vasco_road_to_greenville_road.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580e_vasco_road_to_greenville_road.yml) |
+| 29 | | [I-580 Express Lanes](https://www.alamedactc.org/programs-projects/expresslanesops/580expresslanes/) *Westbound* | | |
+| 29 | 1 | Greenville Rd to Springtown Blvd | February 2016 | [`year_2016_managed_lane_i580w_greenville_road_to_springtown_blvd.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580w_greenville_road_to_springtown_blvd.yml) |
+| 29 | 2 | Springtown to Isabel Ave | February 2016 | [`year_2016_managed_lane_i580w_springtown_blvd_to_isabel_ave.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580w_springtown_blvd_to_isabel_ave.yml) |
+| 29 | 3 | Isabel Ave to Fallon Rd | February 2016 | [`year_2016_managed_lane_i580w_isabel_ave_to_fallon_road.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580w_isabel_ave_to_fallon_road.yml) |
+| 29 | 4 | Fallon Rd to Hacienda Dr | February 2016 | [`year_2016_managed_lane_i580w_fallon_road_to_hacienda_drive.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580w_fallon_road_to_hacienda_drive.yml) |
+| 29 | 5 | Hacienda Dr to San Ramon Rd | February 2016 | [`year_2016_managed_lane_i580w_hacienda_drive_to_san_ramon_road.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2016_managed_lane_i580w_hacienda_drive_to_san_ramon_road.yml) |
+| 31 | | [SR-237 Express Lanes Phase 1](https://511.org/driving/express-lanes/b-sr-237-express-lanes) *Southbound* | | |
+| 31 | 1 | Dixon Landing Rd to N First Ave (Westbound) | March 2012 | |
+| 32 | | [SR-237 Express Lanes Phase 1](https://511.org/driving/express-lanes/b-sr-237-express-lanes) *Northbound* | | |
+| 32 | 1 | N First Ave to Dixon Landing Rd (Eastbound) | March 2012 | |
+| 33 | | [I-680 Contra Costa Express Lanes](https://511.org/driving/express-lanes/i-680-contra-costa-express-lanes) *Southbound* | | |
+| 33 | 1 | Rudgear to Crow Canyon (Crow Canyon SB pricing zone) | October 2017 | [`year_2017_managed_lane_i680n_acosta_blvd_to_livorna_road.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2017_managed_lane_i680n_acosta_blvd_to_livorna_road.yml)|
+| 33 | 2 | Crow Canyon to Alcosta (Alcosta pricing zone) | October 2017 | |
+| 34 | | [I-680 Contra Costa Express Lanes](https://511.org/driving/express-lanes/i-680-contra-costa-express-lanes) *Northbound* | October 2017 | |
+| 34 | 1 | Alcosta to Crow Canyon (Crow Canyon NB pricing zone) | October 2017 | [`year_2017_managed_lane_i680s_benicia_bridge_to_acosta_blvd.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2017_managed_lane_i680s_benicia_bridge_to_acosta_blvd.yml) |
+| 34 | 2 | Crow Canyon to Livorna (Livorna pricing zone) | October 2017 | |
