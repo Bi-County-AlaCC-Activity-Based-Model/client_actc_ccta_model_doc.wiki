@@ -16,6 +16,7 @@ The table below contains brief descriptions of the input files required to execu
 | 2015_XX_trips | External truck trips from 2015 | nonres\ | [Citilabs Cube](http://citilabs.com/products/cube) | [[TruckDistribution]] |
 | ixDaily2015.tpp | Internal-external fixed trip table | nonres\ | [Citilabs Cube](http://citilabs.com/products/cube) | [[FixedDemand]] |
 | ixDaily2015_totals.csv | Internal-external total trips. Converted to dbf. | nonres\ | CSV | [[FixedDemand]] |
+| IZ_OZ_PCT_EXT.dat | Reprojects MTC TM 1.5 1454 TAZ system to Ala-CC Bicounty Model 6593 TAZs. The four columns are TAZ1454, Ala-CC BCM TAZ, Percent of Trips to be distributed from TM 1.5 to BCM | nonres\ | dat | [[FixedDemand]] |
 | ixex_config.csv | Interregional commercial travel assumptions  from Box\Horizon and Plan Bay Area 2050\Futures Planning\Modeling Characteristics\Interregional Volume Assumptions\Interregional Volumes v2.xlsx | nonres\ | CSV | Exit TAZs only |
 | hhFile. **YYYY**.csv | Synthetic population household file created by PopulationSim ( **YYYY** denotes the forecast year) | popsyn\ | CSV | [[PopSynHousehold]] |
 | personFile. **YYYY**.csv | Synthetic population person file created by PopulationSim( **YYYY** denotes the forecast year) | popsyn\ | CSV | [[PopSynPerson]] |
