@@ -25,7 +25,7 @@ The following link attributes are included on the master network.
 | *MANAGED* | Link has a parallel managed lane (1=True, 0=False) | Integer |   |
 | *SEGMENT_ID* | Parallel managed lane unique segment identifier (on managed and general purpose lanes) | Integer |   |
 | *COUNTY* | County name | String |   |
-| *CNTYPE* | Link connector type{::nomarkdown}<br /><ul> <li>BIKE - bike link</li> <li>CRAIL - commuter rail</li> <li>FERRY- ferry link</li> <li>HRAIL - heavy rail link</li> <li>LRAIL- light rail link</li> <li>MAZ - MAZ connector link</li> <li>PED - ped link</li> <li>TANA - regular network link</li> <li>TAZ - TAZ connector link</li></ul>| String |   |
+| *CNTYPE* | Link connector type{::nomarkdown}<br /><ul> <li>BIKE - bike link</li> <li>CRAIL - commuter rail</li> <li>FERRY- ferry link</li> <li>HRAIL - heavy rail link</li> <li>LRAIL- light rail link</li><li>PED - ped link</li> <li>TANA - regular network link</li> <li>TAZ - TAZ connector link</li></ul>| String |   |
 | *TRANSIT* | Is Transit link | Integer |   |
 | *TOLLBOOTH* | Toll link.  See [TOLLBOOTH & TOLLSEG table below](#tollbooth--tollseg). Links with values [less than 11](https://github.com/MetropolitanTransportationCommission/travel-model-two/blob/master/model-files/scripts/block/hwyParam.block) are _bridge tolls_; 11 or above are _value tolls_. | Integer |   |
 | *TOLLSEG* | See [TOLLBOOTH & TOLLSEG table below](#tollbooth--tollseg). | Integer |   |
