@@ -10,6 +10,7 @@ The table below contains brief descriptions of the input files required to execu
 | AC10IXXI.DBF | Truck trips to external gateway | nonres\Inputs\ | DBF | [[TruckDistribution]] |
 | SD2TAZ_KF.PRN | Share of trips for each Superdistrict by TAZs | landuse\ | fixed width text file | [[TruckDistribution]] |
 | Kfactors_SD.MAT | K-Factors from Superdistricts to TAZs | nonres\Inputs\Kfactors | Matrix | [[TruckDistribution]] |
+| truckFF_IItm15_.dat | Friction factors for the commercial vehicle distribution models for internal-internal trips, contains FF for small, medium and combination trucks | nonres\Inputs\Calib | ASCII | [[TruckDistribution]] |
 | truckFF_IEEI.dat | Friction factors for the commercial vehicle distribution models for internal-external trips, contains FF for small, medium and combination trucks | nonres\Inputs\Calib | ASCII | [[TruckDistribution]] |
 | vstruck.fftm15.dat | Friction factors for the commercial vehicle distribution models for very small trucks. Comes from Travel Model 1.5 | nonres\Inputs\Calib | ASCII | [[TruckDistribution]] 
 | TAZ2CO.dat | Renumbers TAZ trips to County. Used for summarizing truck trips. | landuse | ASCII | [[TruckDistribution]] |
