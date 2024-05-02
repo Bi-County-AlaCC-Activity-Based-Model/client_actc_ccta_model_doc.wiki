@@ -85,7 +85,7 @@ The following node attributes are included in the master network.
 |*BIKE_ACCESS* | Node is used by bicycle links | Boolean
 |*RAIL_ACCESS* | Node is used by rail links | Boolean
 |*FAREZONE* | Unique sequential fare zone ID for transit skimming and assignment | Integer
-|*TAP_ID* | Transit access point (TAP) associated connected to this node, <b>NOT USED IN THE MODE</b> | Integer
+|*TAP_ID* | Transit access point (TAP) associated connected to this node, <b>NOT USED IN THE MODEL</b> | Integer
 |*PNR* | Park and Ride node (1=True, 2=False) | Integer
 
 
