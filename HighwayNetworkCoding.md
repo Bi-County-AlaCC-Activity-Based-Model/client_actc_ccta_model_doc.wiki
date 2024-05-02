@@ -32,7 +32,7 @@ The following link attributes are included on the master network.
 | *FT* | Facility type<br /> <ul><li>1: Freeway</li> <li>2: Expressway</li> <li>3: Ramp</li> <li>4:  Divided Arterial</li> <li>5: Undivided Arterial</li> <li>6: Collector</li> <li>7: Local</li> <li>8: Connector (MAZ, TAZ, TAP)</li></ul> | Integer |   |
 | *LANES_[EA,AM,MD,PM,EV]* | Model number of lanes by time period | Integer |   |
 | *USECLASS_[EA,AM,MD,PM,EV]* | Link user class by time period{::nomarkdown}<br /> <ul><li>0 - NA; link open to everyone</li> <li>2 - HOV 2+</li> <li>3 - HOV 3+</li> <li>4 - No combination trucks</li></ul> | Integer |   |
-| *BRT* | Link user class by time period{::nomarkdown}<br /> <ul><li>0 - No Dedicated Bus Lane with Full BRT Treatment</li> <li>1 - Dedicated Bus Lane with Full BRT Treatment/li> <li>2 - Reduced Bus Delays</li> <li>3 - Bus on Shoulder</li></ul> | Integer |   |
+| *BRT* | Link user class by time period<br /> <ul><li>0 - No Dedicated Bus Lane with Full BRT Treatment</li> <li>1 - Dedicated Bus Lane with Full BRT Treatment/li> <li>2 - Reduced Bus Delays</li> <li>3 - Bus on Shoulder</li></ul> | Integer |   |
 | *HAS_TRANSIT* | Link is used by any transit line (1=True, 0=False) | Integer |   |
 
 
