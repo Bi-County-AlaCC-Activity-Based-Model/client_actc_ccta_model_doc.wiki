@@ -1,4 +1,4 @@
-[[Home]] > [[TravelModel]] > [[UsersGuide]] > [[NetworkCoding]] > [[Transit Network Coding]]
+[[Home]] > [[TravelModel]] > [[UsersGuide]] > [[NetworkCoding]] > [[Transit Network]]
 
 ***
 
