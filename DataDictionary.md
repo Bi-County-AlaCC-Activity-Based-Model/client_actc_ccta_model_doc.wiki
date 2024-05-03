@@ -5,6 +5,8 @@
 * [[PopSynPerson]] - Person data file from the population synthesizer
 * [[TruckDistribution]] - Commercial vehicle model parameters
 * [[FixedDemand]] - Internal/external and air passenger travel
+* [[Highway Network Coding]] - Highway Network
+* [[Transit Network Coding]] - Transit Network
 
 ## Definitions of variables in key output files
 
