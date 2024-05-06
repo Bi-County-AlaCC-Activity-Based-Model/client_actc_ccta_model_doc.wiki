@@ -90,7 +90,7 @@ The following node attributes are included in the master network.
 
 
 #### TOLLBOOTH & TOLLSEG
-
+The tolls for the express lanes and bridges are defined in the `hwy/tolls.csv` file. This file is again year-specific.
 | *TOLLBOOTH* | *TOLLSEG* | *Definition* | *Opening Year (or anticipated) for Toll Collection* | *Project Card* |
 |-------------|-----------|--------------|-----------------------------------------------------|----------|
 | 1 | | Benicia-Martinez Bridge | [1962](https://en.wikipedia.org/wiki/Benicia%E2%80%93Martinez_Bridge#Historical_toll_rates) | [`year_2015_hov_lane_benicia_bridge_toll_plaza.yml`](https://github.com/BayAreaMetro/travel-model-two-networks/blob/develop/project_cards/year_2015_hov_lane_benicia_bridge_toll_plaza.yml) |
