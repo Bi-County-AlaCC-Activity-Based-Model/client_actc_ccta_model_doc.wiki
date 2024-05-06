@@ -4,8 +4,8 @@ The table below contains brief descriptions of the input files required to execu
 |-----------|---------|-----------------|-----------|-------------|
 | comeplete_network_with_externals.NET | Highway network | hwy\ | [Citilabs Cube](http://citilabs.com/products/cube) | [[HighwayNetworkCoding]] |
 | ZMAST.dbf | Travel analysis zone-specific data. Gets copied to the scenario folder as TAZDATA.dbf and later converted to csv format | landuse\ | DBF | [[TazData]] |
-| tolls.csv | Toll values by TOLLBOOTH, TOLLSEG and vehicle types allowed on the link. | landuse\ | DBF | [[HighwayNetworkCoding]] |
 | walkAccessBuffers. float.csv | Walk access shares | landuse\ | CSV | [[WalkAccessBuffers]] |
+| truckFF_II.dat | Friction factors for the commercial vehicle distribution models | nonres\ | ASCII | [[TruckDistribution]] |
 | port_sg_2015.dbf | Special generators for Trucks. | nonres\Inputs\calib | DBF | [[TruckDistribution]] |
 | AC10IXXI.DBF | Truck trips to external gateway | nonres\Inputs\ | DBF | [[TruckDistribution]] |
 | SD2TAZ_KF.PRN | Share of trips for each Superdistrict by TAZs | landuse\ | fixed width text file | [[TruckDistribution]] |
@@ -17,13 +17,17 @@ The table below contains brief descriptions of the input files required to execu
 | 2015_XX_trips | External truck trips from 2015 | nonres\ | [Citilabs Cube](http://citilabs.com/products/cube) | [[TruckDistribution]] |
 | ixDaily2015.tpp | Internal-external fixed trip table | nonres\ | [Citilabs Cube](http://citilabs.com/products/cube) | [[FixedDemand]] |
 | ixDaily2015_totals.csv | Internal-external total trips. Converted to dbf. | nonres\ | CSV | [[FixedDemand]] |
-| IZ_OZ_PCT_EXT.dat | Reprojects MTC TM 1.5 1454 TAZ system to Ala-CC Bicounty Model 6593 TAZs. The four columns are TAZ1454, Ala-CC BCM TAZ, Percent of Trips to be distributed from TM 1.5 to BCM | nonres\ | dat | [[FixedDemand]] |
 | ixex_config.csv | Interregional commercial travel assumptions  from Box\Horizon and Plan Bay Area 2050\Futures Planning\Modeling Characteristics\Interregional Volume Assumptions\Interregional Volumes v2.xlsx | nonres\ | CSV | Exit TAZs only |
 | hhFile. **YYYY**.csv | Synthetic population household file created by PopulationSim ( **YYYY** denotes the forecast year) | popsyn\ | CSV | [[PopSynHousehold]] |
 | personFile. **YYYY**.csv | Synthetic population person file created by PopulationSim( **YYYY** denotes the forecast year) | popsyn\ | CSV | [[PopSynPerson]] |
-| Various | Myriad transit files used to define the transit network and service | trn\ | Various | [[TransitNetworkCoding]] |
+| IZ_OZ_PCT_EXT.dat | MTC TAZ 1454 to Ala-CC BCM 6596 Zone Transformation Key, contains how the percent of trips from the 1454 TAZ system is to be reprojected to the BCM TAZ system. Used in the Nonresident model. | landuse\ |  | [[FixedDemand]]  |
+| transit.lin | Year-specific Transit Line file| trn\ |  | [[TransitNetworkCoding]]  |
+| transit_dummy.lin | trnbuild requires that we read in some transit lines, though we're building access links to funnel nodes, so no reading of lines are necessary. a dummy read is entered here to placate trnbuild.| trn\ |  | [[TransitNetworkCoding]]  |
+| vehtype.pts | contains vehicle types, seating capacity, load distribution factor by number for ferry system, BART, bus etc. Used in the update_transit_line_file.py script to create transitPrefixToVehicle.csv file | trn\ |  | [[TransitNetworkCoding]]  |
+| xfare.far | contains transfer fares | trn\ |  | [[TransitNetworkCoding]]  |
+| Various | Myriad other transit files used to define the transit network and service | trn\ | Various | [[TransitNetworkCoding]] |
 | trips**XX**.tpp | Warm start passenger trip tables (**XX** is the [[TimePeriods]] code) | warmstart\ main | [Citilabs Cube](http://citilabs.com/products/cube) | As output by the travel model |
 | tripsIx**XX**.tpp | Warm start internal external trip tables (**XX** is the [[TimePeriods]] code) | warmstart\ nonres | [Citilabs Cube](http://citilabs.com/products/cube) | As output by the travel model |
 | tripsTrk**XX**.tpp | Warm start commercial vehicle trip tables (**XX** is the [[TimePeriods]] code) | warmstart\ nonres | [Citilabs Cube](http://citilabs.com/products/cube) | As output by the travel model |
 | tripsAirPax**XX**.tpp | Warm start air passenger trip tables (**XX** is the [[TimePeriods]] code) | warmstart\ nonres | [Citilabs Cube](http://citilabs.com/products/cube) | [[FixedDemand]] |
-| tripsHsr**XX** **YYYY**.tpp | Warm start Highspeed rail passenger trip tables (**XX** is the [[TimePeriods]] code, **YYYY** is the scenario year) | warmstart\ nonres | [Citilabs Cube](http://citilabs.com/products/cube) | [[FixedDemand]] |
+| tripsHsr**XX****YYYY**.tpp | Warm start Highspeed rail passenger trip tables (**XX** is the [[TimePeriods]] code, **YYYY** is the scenario year) | warmstart\ nonres | [Citilabs Cube](http://citilabs.com/products/cube) | [[FixedDemand]] |
