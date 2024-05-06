@@ -21,11 +21,11 @@ The table below contains brief descriptions of the input files required to execu
 | hhFile. **YYYY**.csv | Synthetic population household file created by PopulationSim ( **YYYY** denotes the forecast year) | popsyn\ | CSV | [[PopSynHousehold]] |
 | personFile. **YYYY**.csv | Synthetic population person file created by PopulationSim( **YYYY** denotes the forecast year) | popsyn\ | CSV | [[PopSynPerson]] |
 | IZ_OZ_PCT_EXT.dat | MTC TAZ 1454 to Ala-CC BCM 6596 Zone Transformation Key, contains how the percent of trips from the 1454 TAZ system is to be reprojected to the BCM TAZ system. Used in the Nonresident model. | landuse\ |  | [[FixedDemand]]  |
-| transit.lin | Year-specific Transit Line file| trn\ |  | [[TransitNetworkCoding]]  |
-| transit_dummy.lin | trnbuild requires that we read in some transit lines, though we're building access links to funnel nodes, so no reading of lines are necessary. a dummy read is entered here to placate trnbuild.| trn\ |  | [[TransitNetworkCoding]]  |
-| vehtype.pts | contains vehicle types, seating capacity, load distribution factor by number for ferry system, BART, bus etc. Used in the update_transit_line_file.py script to create transitPrefixToVehicle.csv file | trn\ |  | [[TransitNetworkCoding]]  |
+| transit.lin | Year-specific Transit Line file| trn\ |  | [[Transit Network]]  |
+| transit_dummy.lin | trnbuild requires that we read in some transit lines, though we're building access links to funnel nodes, so no reading of lines are necessary. a dummy read is entered here to placate trnbuild.| trn\ |  | [[Transit Network]]  |
+| vehtype.pts | contains vehicle types, seating capacity, load distribution factor by number for ferry system, BART, bus etc. Used in the update_transit_line_file.py script to create transitPrefixToVehicle.csv file | trn\ |  | [[Transit Network]]  |
 | xfare.far | contains transfer fares | trn\ |  | [[TransitNetworkCoding]]  |
-| Various | Myriad other transit files used to define the transit network and service | trn\ | Various | [[TransitNetworkCoding]] |
+| Various | Myriad other transit files used to define the transit network and service | trn\ | Various | [[Transit Network]] |
 | trips**XX**.tpp | Warm start passenger trip tables (**XX** is the [[TimePeriods]] code) | warmstart\ main | [Citilabs Cube](http://citilabs.com/products/cube) | As output by the travel model |
 | tripsIx**XX**.tpp | Warm start internal external trip tables (**XX** is the [[TimePeriods]] code) | warmstart\ nonres | [Citilabs Cube](http://citilabs.com/products/cube) | As output by the travel model |
 | tripsTrk**XX**.tpp | Warm start commercial vehicle trip tables (**XX** is the [[TimePeriods]] code) | warmstart\ nonres | [Citilabs Cube](http://citilabs.com/products/cube) | As output by the travel model |
