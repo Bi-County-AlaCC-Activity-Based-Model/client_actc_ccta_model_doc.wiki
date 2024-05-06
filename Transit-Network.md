@@ -133,6 +133,7 @@ The zonal walk connectors (mode=1), zonal drive connectors (mode=2), and transfe
 
 In the final setp of BuildTransitNetwork.job script, the two best (closest) park and ride location for each access mode are selected and the support links that are used in transit skimming and assignment are created using the create_optimal_suplinks.py script.
 
+![](https://raw.githubusercontent.com/BayAreaMetro/modeling-website/master/foswiki_imgs/Transit_Network_Coding.jpg)
 ## 3. Transit Fares
 
 The transit fares are specified in separate files denoted with the “.FAR” extension. The fares are specified in year 2000 cents. There are four types of fare formats used in the MTC model:
