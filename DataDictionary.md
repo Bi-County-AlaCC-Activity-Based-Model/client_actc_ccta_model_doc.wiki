@@ -6,7 +6,7 @@
 * [[TruckDistribution]] - Commercial vehicle model parameters
 * [[FixedDemand]] - Internal/external and air passenger travel
 * [[Highway Network]] - Highway Network
-* [[Transit Network Coding]] - Transit Network
+* [[Transit Network]] - Transit Network
 
 ## Definitions of variables in key output files
 
