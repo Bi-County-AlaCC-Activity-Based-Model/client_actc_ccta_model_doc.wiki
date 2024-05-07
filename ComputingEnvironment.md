@@ -31,4 +31,15 @@ This is needed for CT-RAMP's MatrixManager to directly read Cube matrices. This 
 ## Citilabs Cube Cluster
 The Cube Cluster software allows for the Cube scripts to be multi-threaded. In the current approach, the AlaCC model uses 64 computing nodes or 32 nodes based on the user settings. More details can be obtained in the [SetupConfiguration](https://github.com/wsp-sag/client_actc_ccta_model_doc/wiki/SetupConfiguration) page. Cube Cluster is not strictly necessary, as the Cube scripts can be modified to use only a single computing node. Such an approach would dramatically increase run times.
 
+## GAWK
+Certain text file manipulations are handled in the travel model using the free [GAWK](http://www.gnu.org/software/gawk/) software. GAWK is included in the folder GnuWin32.
+
+## Python
+[Python](https://www.python.org/)(64-bit) 2.7 is used to execute a variety of scripts throughout the model run. The version needed for the AlaCC model is included in the folder user_py27.
+
+## R
+R is used for calculating pre-processing, various metrics and generating output summaries. The R version needed for the AlaCC model is included in the folder R-4.0.4 and the associated1.  libraries are included in the folder 4.0.
+
+
+
 
