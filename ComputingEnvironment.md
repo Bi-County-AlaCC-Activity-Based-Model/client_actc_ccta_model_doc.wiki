@@ -42,7 +42,7 @@ R is used for calculating pre-processing, various metrics and generating output 
 
 ## NetworkWrangler
 
-MTC's network wrangler is used during intermediate model steps to process the network. this is included in the folder NetworkWrangler. **Note that the network wrangler used during the model run and included in the model package is MTC's network wrangler. The one used with travel model one. **
+MTC's network wrangler is used during intermediate model steps to process the network. this is included in the folder NetworkWrangler. **Note that the network wrangler used during the model run and included in the model package is MTC's network wrangler. The one used with travel model one. Not to be confused with WSP's network wrangler used for creating the AlaCC highway and transit network from project cards.**
 
 
 
