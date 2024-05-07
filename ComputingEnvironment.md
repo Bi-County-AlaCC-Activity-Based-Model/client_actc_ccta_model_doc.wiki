@@ -1,5 +1,5 @@
 # Computing Environment
-The hardware and software for the AlaCC Model are described on this page.
+The hardware and software for the AlaCC model are described on this page.
 
 # Hardware
 A single server with the following characteristics:
@@ -8,29 +8,20 @@ Operating system: Microsoft Windows 10 Enterprise;
 Processors: AMD EPYC 7763 64-Core Processor @ 2.44 GHz (32 cores, 64 logical processors);
 Memory: 512.0 GB RAM
 
-# Software
+# Software to be installed by end user
 
-Citilabs Cube Voyager
-The travel model currently uses version 6.4.5 of [Bentley](https://www.bentley.com/software/cube/) Cube software. Cube is used to build skims, manipulate networks, manipulate matrices, and perform assignments. Note: before installing Cube, make sure that Microsoft .NET Framework 3.5 is installed/enabled.
+## Citilabs Cube Voyager
+The travel model currently uses version 6.5.1 of [Bentley](https://www.bentley.com/software/cube/) Cube software. Cube is used to build skims, manipulate networks, manipulate matrices, and perform assignments. Note: before installing Cube, make sure that Microsoft .NET Framework 3.5 is installed/enabled.
 
-Cube Voyager File API
-This is needed for MatrixManager.
+# Software included in package
 
-Java and CT-RAMP
+These software tools are utilized to run various components of the AlaCC model. They are included in the *BCM_Software* folder and packaged as part of the model release. End users do not need to individually install any of the programs listed below. Instead, they can simply copy the entire BCM_Software folder to the computer where the model is being run.
 
+## Java
 
-GAWK
-Certain text file manipulations are handled in the travel model using the free [GAWK](http://www.gnu.org/software/gawk/) software. GAWK must be installed on the computer executing the Cube scripts.
+AlaCC model operates on the open-source Coordinated Travel - Regional Activity-based Modeling Platform (or CT-RAMP) developed by [WSP](https://www.wsp.com/). Same as the one used by MTC's travel model one. The software is written in the [Java](http://java.com/en/) programming language. Because the CT-RAMP software compiles code "on-the-fly", the 64-bit Java Development Kit (version 1.8) is needed to run the CT-RAMP software. The Java Development Kit JDK 1.8.0.162 is included in the BCM_Software folder.
 
-Microsoft Excel
-The CT-RAMP software allows discrete choice models to be specified via so-called [UtilityExpressionCalculators](https://github.com/BayAreaMetro/travel-model-one/tree/master/model-files/model). These files are Excel-based.
+## CT-RAMP
 
-Python
-[Python](https://www.python.org/)(64-bit) is used to execute a variety of scripts throughout the model run. See the section, [Setup your python environment in Conda](https://github.com/BayAreaMetro/modeling-website/wiki/SetupConfiguration#setup-your-python-environment-in-conda), in the [SetupConfiguration](https://github.com/BayAreaMetro/modeling-website/wiki/SetupConfiguration) page of the [UsersGuide](https://github.com/BayAreaMetro/modeling-website/wiki/UsersGuide).
-
-R
-R (and Tableau) is used for calculating various metrics and generating output summaries.
-
-NetworkWrangler
-Clone [NetworkWrangler repo](https://github.com/BayAreaMetro/NetworkWrangler).
+CT-RAMP Java executable JAR file, related configuration files and the model parameters (UEC files) are all stored in the "BCM_Model" folder and packaged as part of the model release. When the end user creates a scenario they are automatically copied to the scenario folder. More details can be obtained in the [SetupConfiguration](https://github.com/wsp-sag/client_actc_ccta_model_doc/wiki/SetupConfiguration) page.
 
