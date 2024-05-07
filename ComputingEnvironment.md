@@ -40,6 +40,9 @@ Certain text file manipulations are handled in the travel model using the free [
 ## R
 R is used for calculating pre-processing, various metrics and generating output summaries. The R version needed for the AlaCC model is included in the folder R-4.0.4 and the associated1.  libraries are included in the folder 4.0.
 
+## NetworkWrangler
+
+MTC's network wrangler is used during intermediate model steps to process the network. this is included in the folder NetworkWrangler. **Note that the network wrangler used during the model run and included in the model package is MTC's network wrangler. The one used with travel model one. **
 
 
 
