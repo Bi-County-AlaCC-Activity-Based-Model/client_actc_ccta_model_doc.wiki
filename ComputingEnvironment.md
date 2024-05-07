@@ -25,3 +25,10 @@ AlaCC model operates on the open-source Coordinated Travel - Regional Activity-b
 
 CT-RAMP Java executable JAR file, related configuration files and the model parameters (UEC files) are all stored in the "BCM_Model" folder and packaged as part of the model release. When the end user creates a scenario they are automatically copied to the scenario folder. More details can be obtained in the [SetupConfiguration](https://github.com/wsp-sag/client_actc_ccta_model_doc/wiki/SetupConfiguration) page.
 
+## Cube Voyager File API
+This is needed for CT-RAMP's MatrixManager to directly read Cube matrices. This is included in the folder VoyagerFileAPI.
+
+## Citilabs Cube Cluster
+The Cube Cluster software allows for the Cube scripts to be multi-threaded. In the current approach, the AlaCC model uses 64 computing nodes or 32 nodes based on the user settings. More details can be obtained in the [SetupConfiguration](https://github.com/wsp-sag/client_actc_ccta_model_doc/wiki/SetupConfiguration) page. Cube Cluster is not strictly necessary, as the Cube scripts can be modified to use only a single computing node. Such an approach would dramatically increase run times.
+
+
