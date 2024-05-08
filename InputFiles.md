@@ -24,7 +24,7 @@ The table below contains brief descriptions of the input files required to execu
 | transit.lin | Year-specific Transit Line file| trn\ |  | [[Transit Network]]  |
 | transit_dummy.lin | trnbuild requires that we read in some transit lines, though we're building access links to funnel nodes, so no reading of lines are necessary. a dummy read is entered here to placate trnbuild.| trn\ |  | [[Transit Network]]  |
 | vehtype.pts | contains vehicle types, seating capacity, load distribution factor by number for ferry system, BART, bus etc. Used in the update_transit_line_file.py script to create transitPrefixToVehicle.csv file | trn\ |  | [[Transit Network]]  |
-| xfare.far | contains transfer fares | trn\ |  | [[TransitNetworkCoding]]  |
+| xfare.far | contains transfer fares | trn\ |  | [[Transit Network]]  |
 | Various | Myriad other transit files used to define the transit network and service | trn\ | Various | [[Transit Network]] |
 | trips**XX**.tpp | Warm start passenger trip tables (**XX** is the [[TimePeriods]] code) | warmstart\ main | [Citilabs Cube](http://citilabs.com/products/cube) | As output by the travel model |
 | tripsIx**XX**.tpp | Warm start internal external trip tables (**XX** is the [[TimePeriods]] code) | warmstart\ nonres | [Citilabs Cube](http://citilabs.com/products/cube) | As output by the travel model |
