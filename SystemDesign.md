@@ -20,9 +20,9 @@ The CT-RAMP Java software allows for the choice models to be distributed across 
 
 ![](https://github.com/BayAreaMetro/modeling-website/blob/master/foswiki_imgs/JPPF_Workflow.png)
 
-Node processes receive tasks, perform those tasks, and return the results. Nodes are configured to communicate with the driver process when they are started. MTC configures the nodes to use 66 GB of memory and 24 threads (see the [[SetupConfiguration]] page for details on where these parameters are specified). The JPPF driver attempts to balance computational loads across available nodes. The driver also retrieves class files, i.e. sets of Java code, from the client application and passes those to the nodes as needed.
+Node processes receive tasks, perform those tasks, and return the results. Nodes are configured to communicate with the driver process when they are started. The JPPF driver attempts to balance computational loads across available nodes. The driver also retrieves class files, i.e. sets of Java code, from the client application and passes those to the nodes as needed.
 
-The CT-RAMP software, which serves as the client, is responsible for creating task objects that can be run in parallel and submitting those to the driver. Because the MTC travel model simulates households, the CT-RAMP software creates packets of 5,000 households and sends those packets to the nodes for processing. As the nodes complete tasks and returns them to the driver, the driver gives the nodes new tasks, attempting to keep each node uniformly busy.
+The CT-RAMP software, which serves as the client, is responsible for creating task objects that can be run in parallel and submitting those to the driver. Because the AlaCC travel model simulates households, the CT-RAMP software creates packets of 5,000 households and sends those packets to the nodes for processing. As the nodes complete tasks and returns them to the driver, the driver gives the nodes new tasks, attempting to keep each node uniformly busy.
 
 ## Household Manager and Matrix Manager
 
@@ -30,4 +30,5 @@ Before executing a model run, the travel model requires a Household Manager and 
 
 The Matrix Manager is tasked with managing all of the skim matrices used by the choice models. When a skim is needed, a request is made to the Matrix Manager, which then reads the required skim from disk and stores it in memory. Once in memory, each matrix is available to any other JPPF node process that may need it.
 
-Both the Household Manager and Matrix Manager have substantial memory footprints.
+Both the Household Manager and Matrix Manager have substantial memory footprints. Currently the household manager is allocated a memory of 20-30 GB and the matrix manager is allocated a memory of 230 GB.
+
