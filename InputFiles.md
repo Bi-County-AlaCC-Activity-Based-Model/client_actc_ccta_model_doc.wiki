@@ -2,7 +2,7 @@ The table below contains brief descriptions of the input files required to execu
 
 | File name | Purpose | Folder Location | File type | File format |
 |-----------|---------|-----------------|-----------|-------------|
-| comeplete_network_with_externals.NET | Highway network | hwy\ | [Citilabs Cube](http://citilabs.com/products/cube) | [[HighwayNetworkCoding]] |
+| comeplete_network_with_externals.NET | Highway network | hwy\ | [Citilabs Cube](http://citilabs.com/products/cube) | [[Highway Network]] |
 | ZMAST.dbf | Travel analysis zone-specific data. Gets copied to the scenario folder as TAZDATA.dbf and later converted to csv format | landuse\ | DBF | [[TazData]] |
 | walkAccessBuffers. float.csv | Walk access shares | landuse\ | CSV | [[WalkAccessBuffers]] |
 | truckFF_II.dat | Friction factors for the commercial vehicle distribution models | nonres\ | ASCII | [[TruckDistribution]] |
