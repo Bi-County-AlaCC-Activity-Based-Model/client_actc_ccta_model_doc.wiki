@@ -1,3 +1,5 @@
+[[Home]] > [[TravelModel]] > [[UsersGuide]] > [[PropertiesFile]]
+
 # CT-RAMP Properties File
 
 The CT-RAMP software that executes the demand model portion of the MTC travel model is controlled by a standard Java control or properties file (please see the SystemDesign page for an overview of the model components). Most of the properties in the file are used to facilitate software execution when calibrating the travel model and/or to locate and fix software bugs. Lines in the properties file that begin with a pound (#) sign are comments and are ignored by the Java software.
