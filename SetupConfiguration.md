@@ -1,1 +1,13 @@
 [[Home]] > [[TravelModel]] > [[UsersGuide]] > [[SetupConfiguration]]
+
+# Installation and Scenario Creation
+This page provides details on installing the AlaCC model and creating a model scenario for a particular year.
+
+## Model Installation
+
+AlaCC Bi-County Model installation files comes in the following three folders:
+
+* BCM_Inputs - this folder holds the input files that are used to create the scenario inputs. There are inputs for four scenario years: 2015, 2020, 2035 and 2050. These files can be used to create a standard scenario for any of these years. Once a scenario is created based on these files, the model can be run as is to get a standard model run. Alternatively, for project analysis, end users can edit the input files based on project conditions, post scenario creation, to perform project specific analysis. The files in this folder are what is typically called as "master" files and are not meant to be edited by end users.
+* BCM_Model - 
+* BCM_Software
+
