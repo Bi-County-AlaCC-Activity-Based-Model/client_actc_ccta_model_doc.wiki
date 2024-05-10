@@ -30,7 +30,9 @@ After downloading the three zipped files, unzip them to the same folder. Ensure 
 ## Model Running and Post Process
 
 Run the model by opening a command prompt in the scenario folder and typing the below command.
+
 ``RunModel.bat  > RunModel.log 2>&1``
 
 To create the core summaries and metrics, the batch file RunPostProcess can be run after a full model run is completed. This batch file can be run by opening a command prompt in the scenario folder and typing the below command.
+
 `RunPostProcess.bat > RunPostProcess.bat.log 2>&1`
