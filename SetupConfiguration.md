@@ -13,5 +13,5 @@ AlaCC Bi-County Model installation files comes in the following three zipped fol
 
 After downloading the three zipped files, unzip them to the same folder. Ensure that the unzipped contents look like below after unzipping.
 
-![Model Schematic](https://github.com/wsp-sag/client_actc_ccta_model_doc/raw/master/foswiki_imgs/alacc_bcm_folders.png)
+![Model Schematic](https://github.com/wsp-sag/client_actc_ccta_model_doc/blob/main/foswiki_imgs/alacc_bcm_folders.png)
 
