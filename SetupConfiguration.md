@@ -1,9 +1,9 @@
 [[Home]] > [[TravelModel]] > [[UsersGuide]] > [[SetupConfiguration]]
 
-# Installation and Scenario Creation
+# Installation, Scenario Creation and Model Running
 This page provides details on installing the AlaCC model and creating a model scenario for a particular year.
 
-## Model Installation
+## Model Installation and Scenario Creation
 
 **Step 1**
 
@@ -25,3 +25,12 @@ After downloading the three zipped files, unzip them to the same folder. Ensure 
 <img src="https://github.com/wsp-sag/client_actc_ccta_model_doc/blob/main/foswiki_imgs/SetUpModel_PBA50_path.png" width="350">
 
 3. CreateScenario batch file is currently set to create scenario for the year 2020. This can be updated by user to either 2015, 2020, 2035 or 2050. The field COMPUTER_SETTING in the SetUpModel_PBA50.bat batch file can be set at either MED or HIGH. The HIGH setting needs the computer to have at least 64 logical cores. MED needs the computer to have at least 32 logical cores. LOW setting is currently not supported.
+
+
+## Model Running and Post Process
+
+Run the model by opening a command prompt in the scenario folder and typing the below command
+``RunModel.bat  > RunModel.log 2>&1``
+
+To create the core summaries and metrics, the batch file RunPostProcess can be run after a full model run is completed. This batch file can be run by opening a command prompt in the scenario folder and typing the below command
+`RunPostProcess.bat > RunPostProcess.bat.log 2>&1`
