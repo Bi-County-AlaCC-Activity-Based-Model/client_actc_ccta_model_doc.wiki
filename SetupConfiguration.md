@@ -23,3 +23,5 @@ After downloading the three zipped files, unzip them to the same folder. Ensure 
 2. Create a new scenario by running the batch file “createScenario.bat” in the folder BCM_Model\model-files. Before running createScenario.bat, make sure to update the locations shown in green and yellow below (SetUpModel_PBA50.bat file). The yellow highlighted locations are the unzipped folders in step 1. Green location is where the scenario will be created. This should take about a minute or less depending on the disk speed.
 
 <img src="https://github.com/wsp-sag/client_actc_ccta_model_doc/blob/main/foswiki_imgs/SetUpModel_PBA50_path.png" width="350">
+
+3. CreateScenario batch file is currently set to create scenario for the year 2020. This can be updated by user to either 2015, 2020, 2035 or 2050. The field COMPUTER_SETTING in the SetUpModel_PBA50.bat batch file can be set at either MED or HIGH. The HIGH setting needs the computer to have at least 64 logical cores. MED needs the computer to have at least 32 logical cores. LOW setting is currently not supported.
