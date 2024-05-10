@@ -12,7 +12,7 @@ AlaCC model runs by calling a series of commands stored in an MS-DOS batch file 
 * Iteration 0:
   * Assigns a set of "warm start" trip tables to the highway network and creates skims
 * Iterations 1-3:
-  * Sets the parameters for the iteration 1 and call the **RunIteration.bat** file ([[RunIterationBatch]]), which performs the following steps:
+  * Sets the parameters for the iteration 1 and call the **RunIteration.bat** file, which performs the following steps:
    * Builds highway and transit skims;
    * Executes the CT-RAMP choice models;
    * Executes the freight models;
