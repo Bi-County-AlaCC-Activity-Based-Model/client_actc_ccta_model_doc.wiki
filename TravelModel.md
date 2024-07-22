@@ -1,6 +1,6 @@
 This is the documentation website for ACTC's and CCTA's Travel Model, also known as the Bi-county Model.
 
-[Welcome Page](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/UsersGuide) - Welcome page with information on agency owners, release information, and the instruction for model request.
+[Welcome Page](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/WelcomePage) - Welcome page with information on agency owners, release information, and the instruction for model request.
 
 [UsersGuide](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/UsersGuide) - Travel Model One User's Guide
 
