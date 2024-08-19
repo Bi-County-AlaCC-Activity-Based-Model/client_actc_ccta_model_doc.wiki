@@ -6,8 +6,16 @@ The hardware and software for the AlaCC model are described on this page.
 A single server with the following characteristics:
 
 Operating system: Microsoft Windows 10 Enterprise;
+
+## Recommended
 Processors: AMD EPYC 7763 64-Core Processor @ 2.44 GHz (32 cores, 64 logical processors);
-Memory: 512.0 GB RAM
+
+Memory: 256.0 GB RAM
+
+## Minimum
+Processors: 32 logical processors
+
+Memory: 256.0 GB RAM
 
 # Software to be installed by end user
 
