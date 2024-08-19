@@ -7,14 +7,16 @@ This page provides details on installing the AlaCC model and creating a model sc
 
 **Step 1**
 
-AlaCC Bi-County Model installation files comes in the following four zipped folders:
+AlaCC Bi-County Model installation files comes in the following four zipped files/folders:
 
 * **AlaCC_Inputs** - this folder holds the input files that are used to create the scenario inputs. There are inputs for four scenario years: 2015, 2020, 2035 and 2050. These files can be used to create a standard scenario for any of these years. Once a scenario is created based on these files, the model can be run as is to get a standard model run. Alternatively, for project analysis, end users can edit the input files based on project conditions, post scenario creation, to perform project specific analysis. The files in this folder are what is typically called as "master" files and are not meant to be edited by end users.
 * **AlaCC_Model** - This is the AlaCC Bi-County version of the MTC travel model one repository and has all the Cube job scripts, CT-RMAP configuration files, CT-RMAP parameter files and  Python/R scripts. The scripts from this folder gets copied into a folder called "CTRAMP" inside scenario folder when a scenario is created.
 * **AlaCC_Software** - All the software needed to run the AlaCC model, apart from Cube are included in this folder. See the section [[ComputingEnvironment]] for details.
 * **AlaCC_PopulationSim** - This is the population synthesizer used for the AlaCC model.
 
-Population Synthesis is a stand alone piece of software and is not needed for the model run unless the user is changing the synthetic population. So, Population Synthesizer is not described in this section. After downloading the four zipped files, unzip them to the same folder. Ensure that the unzipped contents look like below after unzipping.
+Population Synthesis is a stand alone piece of software and is not needed for the model run unless the user is changing the synthetic population. So, Population Synthesizer is not described in this section. 
+
+After downloading the first three zipped files, unzip them to the same folder (no spaces in the folder path). Ensure that the unzipped contents look like below after unzipping. (CAUTION! Make sure that there are no recursive directories. Sometimes, when you unzip a folder, a sub-directory with the same name is created).
 
 <img src="https://github.com/wsp-sag/client_actc_ccta_model_doc/blob/main/foswiki_imgs/alacc_bcm_folders.png" width="480">
 
