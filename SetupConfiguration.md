@@ -31,7 +31,7 @@ After downloading the first three zipped files, unzip them to the same folder (n
 
 ## Model Running and Post Process
 
-Run the model by opening a command prompt in the scenario folder and typing the below command.
+Once the scenario is created, run the model by double clicking the batch file **click_to_runmodel.cmd**. This batch file is a shortcut to run the following command.
 
 ``RunModel.bat  > RunModel.log 2>&1``
 
