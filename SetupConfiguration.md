@@ -14,7 +14,7 @@ AlaCC Bi-County Model installation files comes in the following four zipped fold
 * **AlaCC_Software** - All the software needed to run the AlaCC model, apart from Cube are included in this folder. See the section [[ComputingEnvironment]] for details.
 * **AlaCC_PopulationSim** - This is the population synthesizer used for the AlaCC model.
 
-Population Synthesis is a stand alone piece of software and is not needed for the model run unless the user is changing the synthetic population. After downloading the four zipped files, unzip them to the same folder. Ensure that the unzipped contents look like below after unzipping.
+Population Synthesis is a stand alone piece of software and is not needed for the model run unless the user is changing the synthetic population. So, Population Synthesizer is not described in this section. After downloading the four zipped files, unzip them to the same folder. Ensure that the unzipped contents look like below after unzipping.
 
 <img src="https://github.com/wsp-sag/client_actc_ccta_model_doc/blob/main/foswiki_imgs/alacc_bcm_folders.png" width="480">
 
