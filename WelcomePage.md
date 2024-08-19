@@ -10,3 +10,12 @@ AlaCC is intended for projects in Alameda and Contra Costa Counties. Model struc
 # How to request the Model
 
 More information will be provided after the model is adopted by the two agencies.
+
+# Release date
+
+More information will be provided after the model is adopted by the two agencies.
+
+# Support and issues
+
+More information will be provided after the model is adopted by the two agencies.
+
