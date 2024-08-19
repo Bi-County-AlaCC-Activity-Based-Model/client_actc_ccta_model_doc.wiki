@@ -22,13 +22,12 @@ After downloading the first three zipped files, unzip them to the same folder (n
 
 **Step 2**
 
-1. The model assumes that Cube Voyager is installed in the default location (C:\Program Files\Citilabs\CubeVoyager). If not, please update the location in the file  SetPath.bat (BCM_Model\model-files\runtime)
-2. Create a new scenario by running the batch file “createScenario.bat” in the folder BCM_Model\model-files. Before running createScenario.bat, make sure to update the locations shown in green and yellow below (SetUpModel_PBA50.bat file). The yellow highlighted locations are the unzipped folders in step 1. Green location is where the scenario will be created. This should take about a minute or less depending on the disk speed.
+1. The model assumes that Cube Voyager is installed in the default location (C:\Program Files\Citilabs\CubeVoyager). If not, please update the location in the file  SetPath.bat (AlaCC_Model\model-files\runtime)
+2. Create a new scenario by running the batch file “createScenario_2015.bat” in the folder AlaCC_Model\model-files. Before running createScenario_2015.bat, make sure to update the locations shown in blue, green and yellow below (SetUpModel_PBA50.bat file). The blue/green highlighted locations are the unzipped folders in step 1. Yellow location is where the scenario will be created. This should take about a minute or less depending on the disk speed.
 
 <img src="https://github.com/wsp-sag/client_actc_ccta_model_doc/blob/main/foswiki_imgs/SetUpModel_PBA50_path.png" width="350">
 
-3. CreateScenario batch file is currently set to create scenario for the year 2020. This can be updated by user to either 2015, 2020, 2035 or 2050. The field COMPUTER_SETTING in the SetUpModel_PBA50.bat batch file can be set at either MED or HIGH. The HIGH setting needs the computer to have at least 64 logical cores. MED needs the computer to have at least 32 logical cores. LOW setting is currently not supported.
-
+3. Separate CreateScenario batch file is provided for each scenario year, for ease. The field COMPUTER_SETTING in the SetUpModel_PBA50.bat batch file can be set at either MED or HIGH. The HIGH setting needs the computer to have at least 64 logical cores. MED needs the computer to have at least 32 logical cores.
 
 ## Model Running and Post Process
 
