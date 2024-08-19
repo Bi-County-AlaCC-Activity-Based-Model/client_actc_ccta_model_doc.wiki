@@ -1,15 +1,12 @@
 # Model Information
-This is the _text_.
-1. First item
-2. Second Item
+
+AlaCC is intended for projects in Alameda and Contra Costa Counties. Model structure adapted from MTC's Travel Model One. AlaCC includes all the nine counties and San Joaquin County. AlaCC uses Bentley's Cube software for skimming and assignment. Scenario years are available for 2015, 2020, 2035 and 2050. Land use files and network inputs are based on MTC's PBA 2050.
 
 # Agency Owners
-This is the text.
+
+Alameda County Transportation Commission
+Contra Costa Transportation Authority 
 
 # How to request the Model
 
-## Step 1
-
-## Step 2
-
-This is the text.
+More information will be provided after the model is adopted by the two agencies.
