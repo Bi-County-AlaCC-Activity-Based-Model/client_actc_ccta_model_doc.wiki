@@ -4,7 +4,7 @@ AlaCC is intended for projects in Alameda and Contra Costa Counties. Model struc
 
 # Agency Owners
 
-1. Alameda County Transportation Commission
+1. Alameda County Transportation Commission. Contact Shannon McCarthy smccarthy@alamedactc.org
 2. Contra Costa Transportation Authority 
 
 # How to request the Model
