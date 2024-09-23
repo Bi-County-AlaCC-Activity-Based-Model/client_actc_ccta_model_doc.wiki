@@ -7,3 +7,5 @@ This is the documentation website for ACTC's and CCTA's Travel Model, also known
 [Model Consistency](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/Model-Consistency%2C-Collaboration%2C-and-Transparency) - Model Consistency
 
 Scripts/Code - https://github.com/wsp-sag/travel-model-one/tree/bcm_serial_processing
+
+[AlaCC Model Introductory Training Session - 8/8/24](https://github.com/user-attachments/files/17101357/AlaCC.Training.Session.1.pdf)
