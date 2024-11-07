@@ -13,20 +13,20 @@ Below are the step-by-step instructions on how to set up a python virtual enviro
   conda activate <environment_name>
   conda install -c conda-forge osmnx
   ```
-- clone and install Network Wrangler [bicounty branch](https://github.com/wsp-sag/network_wrangler/tree/bicounty) from GitHub:
+- clone and install Network Wrangler [bicounty branch](https://github.com/network-wrangler/network_wrangler/tree/bicounty) from GitHub:
   ```
   cd <your_working_folder>
-  git clone https://github.com/wsp-sag/network_wrangler
+  git clone https://github.com/network-wrangler/network_wrangler
   cd network_wrangler
   git checkout bicounty
   pip install -e .
   ```
-- clone and install Lasso [bicounty_emme branch](https://github.com/wsp-sag/Lasso/tree/bicounty_emme) from GitHub:
+- clone and install Lasso [bicounty](https://github.com/wsp-sag/Lasso/tree/bicounty) from GitHub:
   ```
   cd <your_working_folder>
   git clone https://github.com/wsp-sag/Lasso
   cd Lasso
-  git checkout bicounty_emme
+  git checkout bicounty
   pip install -e .
   ```
 
