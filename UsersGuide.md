@@ -1,3 +1,5 @@
+[Installation and Running Model](https://github.com/wsp-sag/client_actc_ccta_model_doc/wiki/QuickStart) - A quick start guide to model installation and starting a model run
+
 [ComputingEnvironment](https://github.com/wsp-sag/client_actc_ccta_model_doc/wiki/ComputingEnvironment) - Description of the hardware and software used by the model
 
 [SystemDesign](https://github.com/wsp-sag/client_actc_ccta_model_doc/wiki/SystemDesign) - Description of the manner in which the model utilizes hardware and software
