@@ -22,7 +22,7 @@ Scenario can be created for the four different years that are provided. Easy bat
 
 Batch file is calling SetUpModel_PBA50.bat with “2015” as parameter. Logs of the scenario creation batch file written to SetUpModel_PBA50.log. It is a good practice to check this log file after scenario creation step has run (Takes less than a minute) to ensure there are no errors.
 
-Before running scenario creation batch file – <span style="color:red">important to set path and computer setting!</span>
+Before running scenario creation batch file – **important to set path and computer setting!**
 
 # 
 
