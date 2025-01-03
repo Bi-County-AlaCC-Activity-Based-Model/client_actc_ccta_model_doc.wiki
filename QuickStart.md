@@ -14,11 +14,16 @@ The contents of these folders are as follows:
 
 These folders can reside anywhere in the computer. They need not be in the fastest drive. AlaCC Inputs and AlaCC Model folder is not used during a model run. Those two folders are used only during the scenario creation step. AlaCC Software is used during model run – e.g., for referencing the R executable.
 
-## Scenario Creation
+# Scenario Creation
 
 Scenario can be created for the four different years that are provided. Easy batch files are included for each of the four years. They are inside AlaCC_Model\model-files folder. E.g. createScenario_2015.bat. Contents of createScenario_2015.bat is shown below.
 
 ![Create Scenario](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/tree/main/foswiki_imgs/create_scenario.png)
 
+Batch file is calling SetUpModel_PBA50.bat with “2015” as parameter. Logs of the scenario creation batch file written to SetUpModel_PBA50.log. It is a good practice to check this log file after scenario creation step has run (Takes less than a minute) to ensure there are no errors.
+
+Before running scenario creation batch file – <span style="color:red">important to set path and computer setting!</span>
+
+# 
 
 
