@@ -23,7 +23,16 @@ Scenario can be created for the four different years that are provided. Easy bat
 Batch file is calling SetUpModel_PBA50.bat with “2015” as parameter. Logs of the scenario creation batch file written to SetUpModel_PBA50.log. It is a good practice to check this log file after scenario creation step has run (Takes less than a minute) to ensure there are no errors.
 
 Before running scenario creation batch file – **important to set path and computer setting!**
+![Create Scenario](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/tree/main/foswiki_imgs/SetUpModel_PBA50_path.png)
 
-# 
+
+# Running the Model
+
+Once the scenario is created, to run the model, goto the scenario root folder. E.g. D:\Models\BCM\2015_BaseY_BCM2015. Double click the batch file click_to_runmodel.cmd. It is a shortcut to run the following command
+
+![Create Scenario](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/tree/main/foswiki_imgs/runModel.png)
+
+It runs RunModel.bat – the main controller for the model run. Detailed log file written to RunModel.log file in the same folder (will be ~50 MB by end of the run). Concise log file written to logs\feedback.rpt.
+
 
 
