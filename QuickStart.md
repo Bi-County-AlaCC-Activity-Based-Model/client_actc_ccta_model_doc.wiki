@@ -3,3 +3,13 @@
 AlaCC model comes in three zipped folders shown below. They need to be unzipped first. 
 
 ![Model Package Fodlers](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/tree/main/foswiki_imgs/alacc_installation_folders.png)
+
+The contents of these folders are as follows:
+
+* AlaCC_Inputs: Scenario input files for 2015, 2020, 2035 and 2050
+
+* AlaCC_Model: A branch of MTC’s travel-model-one repository
+
+* AlaCC_Software: All required software bundled here, except Cube
+
+These folders can reside anywhere in the computer. They need not be in the fastest drive. AlaCC Inputs and AlaCC Model folder is not used during a model run. Those two folders are used only during the scenario creation step. AlaCC Software is used during model run – e.g., for referencing the R executable.
