@@ -8,7 +8,7 @@
 
 Scripts/Code - https://github.com/wsp-sag/travel-model-one/tree/bcm_serial_processing
 
-### **AlaCC Model Training**
+**AlaCC Model Training**
 
 <ins>AlaCC Model Introductory Training Session - 8/8/24</ins>
 
