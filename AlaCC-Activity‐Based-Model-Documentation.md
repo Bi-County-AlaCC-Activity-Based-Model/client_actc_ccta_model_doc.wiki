@@ -5,9 +5,9 @@
 
 [Welcome Page](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/WelcomePage) - Information on agency owners, release information, and the instruction for model request.
 
-[UsersGuide](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/UsersGuide) - Travel Model One User's Guide
+[UsersGuide](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/UsersGuide) - AlaCC Model User's Guide
 
-[Model Scripts and Code](https://github.com/wsp-sag/travel-model-one/tree/bcm_serial_processing)
+[Model Scripts and Code](https://github.com/wsp-sag/travel-model-one/tree/bcm_serial_processing) - Link to internal model scripts and coding
 
 [Model Consistency](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/Model-Consistency%2C-Collaboration%2C-and-Transparency) - Documentation of Consistency with MTC Model
 
