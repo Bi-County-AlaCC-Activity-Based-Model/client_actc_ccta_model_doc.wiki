@@ -1,15 +1,15 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP-o7NNY21J9E-0eXGPrPNkJxfnYFIN6lk9Q&s)
 ![](https://www.alamedactc.org/wp-content/uploads/2018/11/AlamedaCTC_web_logo.png)
 
-**This is the documentation website for [ACTC's](https://www.alamedactc.org/) and [CCTA's](https://ccta.net/) Activity-Based Travel Model, known as AlaCC (and formerly known as the Bi-county Model).**
+**This is the documentation website for [ACTC's](https://www.alamedactc.org/) and [CCTA's](https://ccta.net/) Activity-Based Travel Model, known as AlaCC (and formerly known as the Bi-County Model).**
 
 [Welcome Page](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/WelcomePage) - Information on agency owners, release information, and the instruction for model request.
 
 [UsersGuide](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/UsersGuide) - Travel Model One User's Guide
 
-[Model Consistency](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/Model-Consistency%2C-Collaboration%2C-and-Transparency) - Model Consistency
+[Model Scripts and Code](https://github.com/wsp-sag/travel-model-one/tree/bcm_serial_processing)
 
-Scripts/Code - https://github.com/wsp-sag/travel-model-one/tree/bcm_serial_processing
+[Model Consistency](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/Model-Consistency%2C-Collaboration%2C-and-Transparency) - Documentation of Consistency with MTC Model
 
 <ins>AlaCC Model Training Resources</ins>
 
