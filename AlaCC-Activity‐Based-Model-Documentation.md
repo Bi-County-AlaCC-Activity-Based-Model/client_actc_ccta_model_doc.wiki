@@ -1,4 +1,5 @@
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPPnKsGWNi8J2LhX1081JVHxxrLcY5q2kNltiteGGrH2svLj6IS2R7fm4-Sw&s)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fccta.net%2F&psig=AOvVaw1RnqZzsozK2mjHkL8VYURs&ust=1737566525989000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPibiP2ph4sDFQAAAAAdAAAAABAE)
+
 **This is the documentation website for ACTC's and CCTA's Activity-Based Travel Model, known as AlaCC (and formerly known as the Bi-county Model).**
 
 [Welcome Page](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/WelcomePage) - Welcome page with information on agency owners, release information, and the instruction for model request.
