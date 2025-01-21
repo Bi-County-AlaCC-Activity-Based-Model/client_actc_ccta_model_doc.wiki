@@ -12,7 +12,7 @@ Scripts/Code - https://github.com/wsp-sag/travel-model-one/tree/bcm_serial_proce
 
 <ins>AlaCC Model Introductory Training Session - 8/8/24</ins>
 
-Presentation Slides: https://github.com/user-attachments/files/17101357/AlaCC.Training.Session.1.pdf
+[Presentation Slides](https://github.com/user-attachments/files/17101357/AlaCC.Training.Session.1.pdf)
 
 Video Recording: https://www.youtube.com/watch?v=9WU8tPoBpcc
 
