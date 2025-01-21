@@ -10,7 +10,7 @@ Scripts/Code - https://github.com/wsp-sag/travel-model-one/tree/bcm_serial_proce
 
 <ins>AlaCC Model Training Resources</ins>
 
-**AlaCC Model Introductory Training Session - 8/8/24**
+AlaCC Model Introductory Training Session - 8/8/24
 
 [Presentation Slides](https://github.com/user-attachments/files/17101357/AlaCC.Training.Session.1.pdf)
 
