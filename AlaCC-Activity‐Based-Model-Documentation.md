@@ -1,4 +1,4 @@
-![][(https://www.google.com/url?sa=i&url=https%3A%2F%2Fccta.net%2F&psig=AOvVaw1RnqZzsozK2mjHkL8VYURs&ust=1737566525989000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPibiP2ph4sDFQAAAAAdAAAAABAE)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYFUWZhC_4m1G5yI8H7HCUPMd_dBf7NFpIS0M4OnmS_sbTq5lDWtUsiEM7rhjJhQZoztc&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYFUWZhC_4m1G5yI8H7HCUPMd_dBf7NFpIS0M4OnmS_sbTq5lDWtUsiEM7rhjJhQZoztc&usqp=CAU)
 
 **This is the documentation website for ACTC's and CCTA's Activity-Based Travel Model, known as AlaCC (and formerly known as the Bi-county Model).**
 
