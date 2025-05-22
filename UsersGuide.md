@@ -19,3 +19,5 @@
 [NetworkCoding](https://github.com/wsp-sag/client_actc_ccta_model_doc/wiki/NetworkCoding) - Network coding instructions
 
 [DataDictionary](https://github.com/wsp-sag/client_actc_ccta_model_doc/wiki/DataDictionary) - Definitions of variables in key files
+
+[Training Videos](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/AlaCC-Activity%E2%80%90Based-Model-Documentation) - Model framework, running and network wrangler
