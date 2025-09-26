@@ -9,7 +9,7 @@
 
 [Model Scripts and Code](https://github.com/wsp-sag/travel-model-one/tree/bcm_serial_processing) - Link to internal model scripts and coding
 
-[Model Consistency](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/wiki/Model-Consistency%2C-Collaboration%2C-and-Transparency) - Documentation of Consistency with MTC Model
+[Model Consistency](https://github.com/Bi-County-AlaCC-Activity-Based-Model/client_actc_ccta_model_doc/blob/main/reports/AlaCC_Model%20Consistency%20Report_Final_20250616.pdf) - Documentation of Consistency with MTC Model
 
 <ins>AlaCC Model Training Resources</ins>
 
