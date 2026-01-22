@@ -1,5 +1,5 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP-o7NNY21J9E-0eXGPrPNkJxfnYFIN6lk9Q&s)
-![](https://www.alamedactc.org/wp-content/uploads/2018/11/AlamedaCTC_web_logo.png)
+![](https://ccta.ca.gov/wp-content/uploads/2025/06/ccta_logo_full_color.png)
 
 **This is the documentation website for [ACTC's](https://www.alamedactc.org/) and [CCTA's](https://ccta.net/) Activity-Based Travel Model, known as AlaCC (and formerly known as the Bi-County Model).**
 
